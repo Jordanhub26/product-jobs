@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
 Finds remote product and business transformation jobs and saves them to jobs.json for the website.
-GitHub runs this once a day. Nothing personal belongs in this file: it is public.
+GitHub runs this a few times a day. Nothing personal belongs in this file: it is public.
 """
 
+import hashlib
 import html
 import json
 import os
@@ -23,7 +24,10 @@ LOWEST_SALARY = 155000     # lowest starting pay to list
 KEEP_UNLISTED_PAY = True   # keep jobs that do not show pay
 
 # Words typed into each company's own job search
-COMPANY_SEARCHES = ["product manager", "AI product", "business transformation", "business analysis manager"]
+COMPANY_SEARCHES = [
+    "product manager", "AI product", "director product", "forward deployed", "AI transformation",
+    "business transformation", "business analysis manager", "strategic initiatives",
+]
 
 # Words typed into the Himalayas remote job board
 BOARD_SEARCHES = [
@@ -31,6 +35,8 @@ BOARD_SEARCHES = [
     "senior product manager healthcare", "product manager pharma", "product manager life sciences",
     "applied AI product", "senior product manager", "product manager",
     "business analysis manager", "business transformation",
+    "forward deployed strategist", "AI strategist", "AI transformation", "AI enablement", "director product management",
+    "principal product manager", "group product manager", "product owner", "product operations", "strategic initiatives",
 ]
 
 # Company careers sites: (name, careers site, site name, sector, Fortune 500?)
@@ -58,12 +64,55 @@ COMPANIES = [
     ("GE HealthCare", "gehc.wd5.myworkdayjobs.com", "GEHC_ExternalSite", "healthcare", True),
     ("Medtronic", "medtronic.wd1.myworkdayjobs.com", "MedtronicCareers", "healthcare", False),
     ("Salesforce", "salesforce.wd12.myworkdayjobs.com", "External_Career_Site", "technology", True),
+    ("athenahealth", "athenahealth.wd1.myworkdayjobs.com", "External", "healthcare", False),
+    ("Highmark Health", "highmarkhealth.wd1.myworkdayjobs.com", "highmark", "healthcare", False),
+    ("Allstate", "allstate.wd5.myworkdayjobs.com", "allstate_careers", "other", True),
+    ("Capital One", "capitalone.wd12.myworkdayjobs.com", "Capital_One", "other", True),
+    ("Zillow", "zillow.wd5.myworkdayjobs.com", "Zillow_Group_External", "technology", False),
+]
+
+# Companies that publish all their openings in one public list: (name, service, name on that service, sector)
+FEEDS = [
+    ("AcuityMD", "greenhouse", "acuitymd", "healthcare"),
+    ("Ambience Healthcare", "ashby", "ambiencehealthcare", "healthcare"),
+    ("Ascertain", "ashby", "ascertain", "healthcare"),
+    ("Care Access", "greenhouse", "careaccess", "pharma"),
+    ("CertifyOS", "ashby", "certifyos", "healthcare"),
+    ("Clarium", "ashby", "clarium", "healthcare"),
+    ("Collective Health", "greenhouse", "collectivehealth", "healthcare"),
+    ("Doctronic", "ashby", "doctronic", "healthcare"),
+    ("Flatiron Health", "greenhouse", "flatironhealth", "pharma"),
+    ("Fullscript", "lever", "fullscript", "healthcare"),
+    ("Included Health", "lever", "includedhealth", "healthcare"),
+    ("Iterative Health", "greenhouse", "iterativehealth", "pharma"),
+    ("Komodo Health", "greenhouse", "komodohealth", "pharma"),
+    ("Maven Clinic", "greenhouse", "mavenclinic", "healthcare"),
+    ("Natera", "greenhouse", "natera", "healthcare"),
+    ("NeueHealth", "greenhouse", "neuehealth", "healthcare"),
+    ("Omada Health", "greenhouse", "omadahealth", "healthcare"),
+    ("Oscar Health", "greenhouse", "oscar", "healthcare"),
+    ("Parachute Health", "greenhouse", "parachutehealth", "healthcare"),
+    ("Veeva", "lever", "veeva", "pharma"),
+    ("Zocdoc", "greenhouse", "zocdoc", "healthcare"),
+    ("Airbnb", "greenhouse", "airbnb", "technology"),
+    ("Assured", "ashby", "assured", "technology"),
+    ("Cresta", "greenhouse", "cresta", "technology"),
+    ("Experian", "smartrecruiters", "Experian", "technology"),
+    ("GitLab", "greenhouse", "gitlab", "technology"),
+    ("Glean", "greenhouse", "gleanwork", "technology"),
+    ("Instacart", "greenhouse", "instacart", "technology"),
+    ("Lattice", "greenhouse", "lattice", "technology"),
+    ("Samsara", "greenhouse", "samsara", "technology"),
+    ("ServiceTrade", "greenhouse", "servicetrade", "technology"),
+    ("Tribe AI", "ashby", "tribe-ai", "technology"),
+    ("Upstart", "greenhouse", "upstart", "technology"),
+    ("Vanta", "ashby", "vanta", "technology"),
 ]
 
 # A job is skipped if its TITLE contains any of these
 SKIP_TITLES = [
-    r"\bdirector\b", r"\bvp\b", r"vice president", r"\bhead of\b", r"\bchief\b", r"\bintern(ship)?\b",
-    r"\bjunior\b", r"\bjr\b", r"entry[- ]level", r"\bassociate product (manager|owner)\b", r"product (design|pricing)", r"\bassistant\b", r"\bco-?op\b",
+    r"(medical|clinical|managing|executive|art|creative) director", r"\bdirector,? (of )?(engineering|design)\b", r"\bvp\b", r"vice president", r"\bhead of\b", r"\bchief\b", r"\bintern(ship)?\b",
+    r"\bjunior\b", r"\bjr\b", r"entry[- ]level", r"\bassociate product (manager|owner)\b", r"product (design|pricing|support|security|counsel)", r"\bassistant\b", r"\bco-?op\b",
     r"product marketing", r"\bbrand\b", r"\bsales\b", r"engineer(?!ing)", r"developer", r"scientist",
     r"\bmarketing manager\b", r"\bmerchandis", r"\(contract\)|\bcontract (role|position|to hire)\b", r"\bpart[- ]time\b", r"\bphysician\b", r"\bnurse\b",
 ]
@@ -117,6 +166,10 @@ class SourceError(Exception):
     pass
 
 
+class OutOfTime(SourceError):
+    pass
+
+
 def make_ssl_context():
     try:
         import certifi
@@ -128,18 +181,23 @@ def make_ssl_context():
 SSL_CONTEXT = make_ssl_context()
 
 
-PACE = {"gap": 1.5, "last": 0.0}   # seconds between requests; grows if a site says to slow down
+# Seconds between requests, kept apart for each service. They grow if a site says to slow down.
+PACES = {"workday": {"gap": 1.5, "last": 0.0}, "feeds": {"gap": 0.7, "last": 0.0}, "himalayas": {"gap": 1.5, "last": 0.0}}
 STARTED = time.time()
-TIME_LIMIT = 48 * 60               # stop before GitHub's one hour limit so the results are saved
+TIME_LIMIT = 42 * 60               # stop before GitHub's one hour limit so the results are saved
 
 
-def take_turn():
+def take_turn(url):
+    """Wait until it is polite to ask this service again."""
+    host = urllib.parse.urlsplit(url).netloc
+    pace = PACES["workday" if "myworkdayjobs" in host else "himalayas" if "himalayas" in host else "feeds"]
     if time.time() - STARTED > TIME_LIMIT:
-        raise SourceError("the search ran out of time")
-    wait = PACE["last"] + PACE["gap"] - time.time()
+        raise OutOfTime("the search ran out of time")
+    wait = pace["last"] + pace["gap"] - time.time()
     if wait > 0:
         time.sleep(wait)
-    PACE["last"] = time.time()
+    pace["last"] = time.time()
+    return pace
 
 
 def get_json(url, body=None, tries=4):
@@ -151,7 +209,7 @@ def get_json(url, body=None, tries=4):
     problem = "unknown problem"
     for attempt in range(tries):
         wait = 3 * (attempt + 1)
-        take_turn()
+        pace = take_turn(url)
         try:
             request = urllib.request.Request(url, data=data, headers=headers)
             with urllib.request.urlopen(request, timeout=30, context=SSL_CONTEXT) as reply:
@@ -159,7 +217,7 @@ def get_json(url, body=None, tries=4):
         except urllib.error.HTTPError as error:
             problem = "the site answered with error %s" % error.code
             if error.code == 429:
-                PACE["gap"] = min(PACE["gap"] * 1.5, 6)
+                pace["gap"] = min(pace["gap"] * 1.5, 6)
                 try:
                     wait = min(max(int(error.headers.get("Retry-After") or 0), 30 * (attempt + 1)), 180)
                 except ValueError:
@@ -202,19 +260,30 @@ def extra_searches():
 EXTRA = extra_searches()
 
 
+SENIOR = r"\b(manager|mgr|lead|leader|principal|partner|consultant|advisor|strategist|director|sr|senior|staff)\b"
+
+
 def title_fits(title):
     t = title.lower()
+    if not re.search(r"project|program|construction", t):
+        t = re.sub(r"\bpm\b", "product manager", t)
     if any(re.search(pattern, t) for pattern in SKIP_TITLES):
         return False
     if any(all(word in t for word in line.split()) for line in EXTRA):
         return True
     if re.search(r"\bproduct (manager|owner|lead)\b|\bproduct management\b|\bmanager,? (\w+ ){0,3}products?\b|"
-                 r"\bai product\b|\bdigital product\b|forward[- ]deployed (ai )?(product|strateg|lead|manager)", t):
+                 r"\bproduct (solutions|innovation|strategy|performance|operations|development)\b.*\b(manager|lead|director|principal)\b|"
+                 r"\b(manager|lead|director|principal)\b.*\bproduct (solutions|innovation|strategy|performance|operations|ai)\b|"
+                 r"\bdirector,? (of )?([\w&]+,? ){0,3}products?\b(?! (engineer|development|manufact|quality|supply|safety))|"
+                 r"\bai product\b|\bdigital product\b|"
+                 r"forward[- ]deployed (ai |business |senior )*(product|strateg|lead|manager|consultant)", t):
         return True
-    if re.search(r"business (process )?transformation", t):
-        return bool(re.search(r"\b(manager|lead|principal|partner|consultant|advisor|strategist|sr|senior)\b", t))
+    if re.search(r"\bai (strateg(y|ist)|enablement|transformation|adoption|innovation)\b|"
+                 r"business (process )?transformation|digital transformation|strategic initiatives|technology enablement|"
+                 r"business applications|(ai|digital|product) (engagement|delivery)", t):
+        return bool(re.search(SENIOR, t))
     return bool(re.search(r"business (systems )?(analysis|analyst|analysts|analytics & analysis)\b", t)
-                and re.search(r"\b(manager|mgr|lead|leader|principal|practice)\b", t))
+                and re.search(r"\b(manager|mgr|lead|leader|principal|practice|director)\b", t))
 
 
 PHARMA_WORDS = ["pharmaceutical", "biotech", "biopharma", "life sciences", "clinical trial", "clinical development", "gxp",
@@ -253,9 +322,9 @@ def is_digital(title, text):
 
 def which_resume(title, sector):
     t = title.lower()
-    if re.search(r"forward[- ]deployed|client partner|implementation", t):
+    if re.search(r"forward[- ]deployed|client partner|implementation|strategist|engagement|delivery", t):
         return "Forward Deployed PM / Client Partner"
-    if re.search(r"business (process )?transformation|business (systems )?analy", t):
+    if re.search(r"business (process )?transformation|business (systems )?analy|strategic initiatives|enablement|business applications", t):
         return "BA Leader"
     return {"pharma": "PHLS (pharma)", "healthcare": "HCR (healthcare payer)"}.get(sector, "AI Digital PM")
 
@@ -295,7 +364,7 @@ REMOTE_PLACE = re.compile(r"\bremote\b|work (at|from) home|\bvirtual\b|telecommu
 REMOTE_TEXT = re.compile(
     r"\b(100%|fully|full[- ]time) remote\b|work virtually full[- ]time|"
     r"\b(is|as) (a |an )?(\w+[- ]){0,2}(remote|work[- ](at|from)[- ]home)\b|"
-    r"\bremote (position|role|opportunity|job)\b|may be performed remotely|"
+    r"\bremote (position|role|opportunity|job)\b|\bremote[- ]eligible\b|may be performed remotely|"
     r"\b(position|role|job) (is|will be) (\w+ )?remote\b", re.I)
 OFFICE_TEXT = re.compile(
     r"requires associates to be in[- ]office|this (is a|role is|position is)( a)? hybrid|"
@@ -343,7 +412,7 @@ def state_rules(places, text):
     for found in re.finditer(r"\b(?:excluding|except(?: for)?|not (?:available|eligible|open) (?:in|to)(?: residents of)?) "
                              r"((?:%s)[^.]{0,160})" % STATES, text):
         out.update(states_in(found.group(1)))
-    found = re.search(r"\bmust (?:\w+ )?(?:reside|live) (?:in|within)([^.]{0,200})", text, re.I)
+    found = re.search(r"\b(?:must (?:\w+ )?|open to candidates who )(?:reside|live) (?:in|within)([^.]{0,200})", text, re.I)
     if found and not re.search(r"\b(or|unless|prefer\w*) [^.]*remote", found.group(1), re.I):
         only = states_in(found.group(1))
     commute = re.search(r"candidates not within a (?:reasonable )?commuting distance", text, re.I)
@@ -383,7 +452,7 @@ def strong_match(title, sector, checks):
     if re.search(r"\b(ai|digital)\b|forward[- ]deployed", t):
         return True
     return sector in ("pharma", "healthcare") and bool(
-        re.search(r"\b(sr|senior|lead|principal|staff|group|manager, product)\b|business (process )?transformation|business (systems )?analy", t))
+        re.search(r"\b(sr|senior|lead|principal|staff|group|director|manager, product)\b|business (process )?transformation|business (systems )?analy", t))
 
 
 def build_notes(text, pay, remote):
@@ -454,6 +523,20 @@ def last_day(end):
         return ""
 
 
+# Ads already read on an earlier run, so each one is only opened once
+KNOWN = {"jobs": {}, "no": {}}
+
+
+def ad_id(*parts):
+    return hashlib.sha1("|".join(parts).encode("utf-8")).hexdigest()[:10]
+
+
+def rules_id():
+    """Changes whenever this file or searches.txt does, so every ad is read again under the new rules."""
+    with open(os.path.abspath(__file__), "rb") as this_file:
+        return hashlib.sha1(this_file.read() + "|".join(EXTRA).encode("utf-8")).hexdigest()[:10]
+
+
 def search_company(name, host, site, sector, fortune):
     base = "https://%s/wday/cxs/%s/%s" % (host, host.split(".")[0], site)
     checked, problems, searches = set(), [], COMPANY_SEARCHES + EXTRA
@@ -462,6 +545,8 @@ def search_company(name, host, site, sector, fortune):
             try:
                 reply = get_json(base + "/jobs", {
                     "appliedFacets": {}, "limit": 20, "offset": offset, "searchText": words})
+            except OutOfTime:
+                raise
             except SourceError as error:
                 problems.append(str(error))
                 break
@@ -474,11 +559,20 @@ def search_company(name, host, site, sector, fortune):
                 age = days_ago(posting.get("postedOn"))
                 if (age is not None and age > DAYS_BACK) or not title_fits(title):
                     continue
+                ad = ad_id(host, path)
+                if ad in KNOWN["no"]:
+                    continue
+                if ad in KNOWN["jobs"]:
+                    yield dict(KNOWN["jobs"][ad])
+                    continue
                 try:
                     info = get_json(base + path).get("jobPostingInfo") or {}
+                except OutOfTime:
+                    raise
                 except SourceError as error:
                     problems.append(str(error))
                     continue
+                KNOWN["no"][ad] = date.today().isoformat()  # taken back below if the job passes
                 country = (info.get("country") or {}).get("descriptor") or "United States"
                 if "United States" not in country or info.get("canApply") is False:
                     continue
@@ -490,10 +584,11 @@ def search_company(name, host, site, sector, fortune):
                 job = {"title": title, "company": name, "place": shown, "posted": posted[:10],
                        "link": link, "source": name, "via": "Company careers site", "fortune": fortune, "sector": sector,
                        "req": info.get("jobReqId") or "", "places": places,
-                       "closes": last_day(info.get("endDate"))}
+                       "closes": last_day(info.get("endDate")), "ad": ad}
                 remote = remote_status(" ".join(places), info.get("remoteType"), title, text)
                 job = judge(job, text, find_pay(text), remote)
                 if job:
+                    del KNOWN["no"][ad]
                     yield job
             # Results come best match first, so a page with nothing suitable means the rest will not fit
             if len(postings) < 20 or not any(title_fits(p.get("title") or "") for p in postings):
@@ -502,6 +597,116 @@ def search_company(name, host, site, sector, fortune):
             break
     if problems:
         raise SourceError(problems[-1])
+
+
+ABROAD = re.compile(
+    r"\b(canada|toronto|vancouver|montreal|ottawa|united kingdom|uk|england|london|ireland|dublin|germany|berlin|munich|"
+    r"france|paris|spain|madrid|barcelona|portugal|lisbon|netherlands|amsterdam|italy|poland|warsaw|krakow|romania|hungary|"
+    r"budapest|czech\w*|prague|switzerland|sweden|denmark|israel|tel aviv|india|bengaluru|bangalore|mumbai|pune|hyderabad|delhi|"
+    r"china|beijing|shanghai|japan|tokyo|korea|seoul|singapore|philippines|manila|australia|sydney|melbourne|new zealand|brazil|"
+    r"mexico(?<!new mexico)|colombia|argentina|costa rica|latam|emea|apac|europe|serbia|ukraine|turkey|dubai|uae|taiwan|malaysia|"
+    r"vietnam|thailand|indonesia|south africa|kenya|nigeria|egypt)\b", re.I)
+
+
+def in_us(place):
+    if re.search(r"\b(US|USA|U\.S\.|United States|North America)(?!\w)|\b(%s)\b|, (?!CA\b)(%s)\b" % (STATES, CODES), place):
+        return True
+    return not ABROAD.search(place)
+
+
+def read_greenhouse(token):
+    reply = get_json("https://boards-api.greenhouse.io/v1/boards/%s/jobs?content=true" % token)
+    for item in reply["jobs"]:
+        yield {"id": item["id"], "title": item.get("title"), "link": item.get("absolute_url"),
+               "posted": item.get("first_published") or item.get("updated_at"),
+               "places": [(item.get("location") or {}).get("name")] + [o.get("location") or o.get("name") for o in item.get("offices") or []
+                          if REMOTE_PLACE.search(o.get("name") or "")],
+               "text": item.get("content")}
+
+
+def read_ashby(token):
+    reply = get_json("https://api.ashbyhq.com/posting-api/job-board/%s?includeCompensation=true" % token)
+    for item in reply["jobs"]:
+        if item.get("isListed") is False:
+            continue
+        pay = None
+        for part in (item.get("compensation") or {}).get("summaryComponents") or []:
+            if (part.get("compensationType"), part.get("interval"), part.get("currencyCode")) == ("Salary", "1 YEAR", "USD"):
+                low, high = part.get("minValue"), part.get("maxValue")
+                pay = (low or high, high or low) if low or high else None
+        kind = item.get("workplaceType") or ""
+        yield {"id": item["id"], "title": item.get("title"), "link": item.get("jobUrl"), "posted": item.get("publishedAt"),
+               "places": [item.get("location")] + [p.get("location") for p in item.get("secondaryLocations") or []],
+               "kind": kind, "text": item.get("descriptionHtml") or item.get("descriptionPlain"), "pay": pay}
+
+
+def read_lever(token):
+    for item in get_json("https://api.lever.co/v0/postings/%s?mode=json" % token):
+        if item.get("country") not in (None, "", "US"):
+            continue
+        groups, kind, salary = item.get("categories") or {}, item.get("workplaceType") or "", item.get("salaryRange") or {}
+        pay = None
+        if salary.get("currency") == "USD" and (salary.get("min") or 0) >= 40000 and salary.get("max"):
+            pay = (salary["min"], salary["max"])
+        text = " ".join([item.get("description") or ""] + ["%s %s" % (part.get("text"), part.get("content")) for part in item.get("lists") or []]
+                        + [item.get("additional") or ""])
+        yield {"id": item["id"], "title": item.get("text"), "link": item.get("hostedUrl"),
+               "posted": datetime.fromtimestamp((item.get("createdAt") or 0) / 1000).date().isoformat(),
+               "places": groups.get("allLocations") or [groups.get("location")],
+               "kind": "" if kind == "unspecified" else kind, "text": text, "pay": pay}
+
+
+def read_smartrecruiters(token):
+    base = "https://api.smartrecruiters.com/v1/companies/%s/postings" % token
+    seen = set()
+    for words in ("product", "business", "AI"):
+        for offset in range(0, 300, 100):
+            page = get_json("%s?country=us&limit=100&offset=%d&q=%s" % (base, offset, words))["content"]
+            for item in page:
+                if item["id"] in seen or not title_fits(item.get("name") or ""):
+                    continue
+                seen.add(item["id"])
+                place = item.get("location") or {}
+                if not place.get("remote"):
+                    continue
+                info = get_json("%s/%s" % (base, item["id"]))
+                parts = ((info.get("jobAd") or {}).get("sections") or {}).values()
+                yield {"id": item["id"], "title": item.get("name"), "kind": "Remote",
+                       "link": info.get("postingUrl") or "https://jobs.smartrecruiters.com/%s/%s" % (token, item["id"]),
+                       "posted": item.get("releasedDate"), "places": ["Remote, United States"],
+                       "text": " ".join(p.get("text") or "" for p in parts if isinstance(p, dict))}
+            if len(page) < 100:
+                break
+
+
+READERS = {"greenhouse": read_greenhouse, "ashby": read_ashby, "lever": read_lever, "smartrecruiters": read_smartrecruiters}
+
+
+def search_feed(name, service, token, sector):
+    oldest, listed = (date.today() - timedelta(days=DAYS_BACK)).isoformat(), set()
+    for item in READERS[service](token):
+        title = re.sub(r"\s+", " ", html.unescape(item["title"] or "")).strip()
+        posted = (item["posted"] or "")[:10]
+        if posted < oldest or not title_fits(title) or not item["link"]:
+            continue
+        places = [p for p in dict.fromkeys(item["places"]) if p]
+        near = [p for p in places if in_us(p)]
+        if places and not near:
+            continue
+        text = plain_text(item["text"])
+        same = (title.lower(), text[:600])
+        remote = remote_status(" ".join(near), item.get("kind"), title, text)
+        if remote == "yes" and HYBRID_DAYS.search(text):
+            remote = "maybe"
+        if remote == "no" or same in listed:   # one opening is often repeated for each city
+            continue
+        listed.add(same)
+        job = {"title": title, "company": name, "place": "; ".join(near[:4]) or "Remote", "posted": posted, "link": item["link"],
+               "source": name, "via": "Company careers site", "fortune": is_fortune(name), "sector": sector,
+               "req": str(item["id"]), "places": near}
+        job = judge(job, text, item.get("pay") or find_pay(text), remote)
+        if job:
+            yield job
 
 
 def search_molina():
@@ -622,32 +827,42 @@ def job_key(job):
     return key + "|" + job["req"] if job.get("req") else key
 
 
-def load_jobs():
+def load_saved():
     try:
         with open(JOBS_FILE, encoding="utf-8") as saved:
-            return json.load(saved).get("jobs") or {}
-    except (OSError, ValueError, AttributeError):
+            data = json.load(saved)
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
         return {}
 
 
 # -------------------------------------- run --------------------------------------
 
 def main():
-    before = load_jobs()
+    saved = load_saved()
+    before, checks = saved.get("jobs") or {}, saved.get("sources") or {}
     cutoff = (date.today() - timedelta(days=DAYS_BACK)).isoformat()
-    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    clock = datetime.now(timezone.utc)
+    now = clock.isoformat(timespec="seconds")
+    began = saved.get("began") or min([j["found"] for j in before.values()] + [now])
     # Earlier jobs stay listed until their source has been checked again.
     jobs = {k: j for k, j in before.items() if j["posted"] >= cutoff}
-    found_now, problems, worked = set(), [], 0
+    rules = rules_id()
+    if saved.get("rules") == rules:
+        KNOWN["no"] = {ad: day for ad, day in (saved.get("skipped") or {}).items() if day >= cutoff}
+        KNOWN["jobs"] = {j["ad"]: j for j in jobs.values() if j.get("ad")}
+    found_now, worked = set(), 0
 
-    # Start at a different company each day, so the same ones are never always last
-    turn = date.today().toordinal() * 5 % len(COMPANIES)
+    # The quick sources run every time. The slower company sites take turns, longest wait first.
     sources = [("Himalayas", search_board), ("Molina Healthcare", search_molina)]
-    sources += [(c[0], lambda c=c: search_company(*c)) for c in COMPANIES[turn:] + COMPANIES[:turn]]
+    sources += [(c[0], lambda c=c: search_feed(*c)) for c in FEEDS]
+    slow = [(c[0], lambda c=c: search_company(*c)) for c in COMPANIES]
+    sources += sorted(slow, key=lambda source: (checks.get(source[0]) or {}).get("tried") or "")
     waiting = [(name, search, True) for name, search in sources]
     while waiting:
         name, search, again = waiting.pop(0)
         print("Checking %s..." % name, flush=True)
+        note = checks.setdefault(name, {})
         finished = False
         try:
             for job in search():
@@ -667,22 +882,31 @@ def main():
                 print("   %s | %s\n      %s" % (job["title"], job["company"], job["link"]), flush=True)
             finished = True
             worked += 1
+            note.update(ok=now, tried=now, why="")
+        except OutOfTime:
+            print("   Out of time. This one and the rest go first on the next run.", flush=True)
+            break
         except SourceError as error:
-            if again and "ran out of time" not in str(error):
+            if again:
                 waiting.append((name, search, False))
                 print("   Will try again at the end: %s" % error, flush=True)
             else:
-                problems.append({"name": name, "why": str(error)})
                 print("   Not fully checked: %s" % error, flush=True)
+            note.update(tried=now, why=str(error))
         except (KeyError, TypeError, AttributeError, ValueError) as error:
-            problems.append({"name": name, "why": "its job data has changed"})
+            note.update(tried=now, why="its job data has changed")
             print("   Skipped: this site's data has changed (%r)" % error, flush=True)
         if finished:  # drop jobs this source no longer lists
             jobs = {k: j for k, j in jobs.items() if j["source"] != name or k in found_now}
 
+    names = [name for name, _ in sources]
+    checks = {name: checks.get(name) or {} for name in names}
+    late = (clock - timedelta(hours=30)).isoformat(timespec="seconds")
+    problems = [{"name": n, "why": checks[n].get("why") or "waiting for its turn"} for n in names if (checks[n].get("ok") or "") < late]
     with open(JOBS_FILE, "w", encoding="utf-8") as out:
-        json.dump({"searched": now, "days": DAYS_BACK, "problems": problems, "extra": EXTRA, "jobs": jobs}, out, indent=1)
-    print("\nDone: %d jobs. %d of %d sources worked." % (len(jobs), worked, len(sources)))
+        json.dump({"searched": now, "began": began, "days": DAYS_BACK, "problems": problems, "extra": EXTRA, "sources": checks,
+                   "rules": rules, "skipped": KNOWN["no"], "jobs": jobs}, out, indent=1)
+    print("\nDone: %d jobs. %d of %d sources checked this time." % (len(jobs), worked, len(sources)))
 
 
 if __name__ == "__main__":
