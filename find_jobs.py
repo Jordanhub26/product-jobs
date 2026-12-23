@@ -63,7 +63,7 @@ COMPANIES = [
 # A job is skipped if its TITLE contains any of these
 SKIP_TITLES = [
     r"\bdirector\b", r"\bvp\b", r"vice president", r"\bhead of\b", r"\bchief\b", r"\bintern(ship)?\b",
-    r"\bjunior\b", r"\bjr\b", r"entry[- ]level", r"\bassociate product manager\b", r"\bassistant\b", r"\bco-?op\b",
+    r"\bjunior\b", r"\bjr\b", r"entry[- ]level", r"\bassociate product (manager|owner)\b", r"product (design|pricing)", r"\bassistant\b", r"\bco-?op\b",
     r"product marketing", r"\bbrand\b", r"\bsales\b", r"engineer(?!ing)", r"developer", r"scientist",
     r"\bmarketing manager\b", r"\bmerchandis", r"\(contract\)|\bcontract (role|position|to hire)\b", r"\bpart[- ]time\b", r"\bphysician\b", r"\bnurse\b",
 ]
@@ -92,10 +92,12 @@ FORTUNE_NAMES = {re.sub(r"[^a-z0-9]", "", n.lower()) for n in (
     "Disney|The Walt Disney Company|Comcast|NBCUniversal|Verizon|AT&T|T-Mobile|Charter Communications|Lowe's|The Home Depot|"
     "Home Depot|Best Buy|Nike|Starbucks|McDonald's|PepsiCo|Procter & Gamble|General Motors|Ford|Tesla|Boeing|Lockheed Martin|"
     "RTX|Honeywell|Caterpillar|John Deere|3M|UPS|FedEx|Marriott International|Hilton|Delta Air Lines|United Airlines|"
-    "American Airlines|ADP|Automatic Data Processing|Equinix|Wayfair|eBay|Chewy|Expedia Group|Booking Holdings").split("|")}
+    "American Airlines|ADP|Automatic Data Processing|Equinix|Wayfair|eBay|Chewy|Expedia Group|Booking Holdings|Lennar|CDW|GE Vernova|CenturyLink|Lumen|Lumen Technologies|General Dynamics|"
+    "General Dynamics Information Technology|Cencora").split("|")}
 
 
 def is_fortune(company):
+    company = re.sub(r" - internal$", "", company.strip(), flags=re.I)
     name = re.sub(r",? (inc|llc|corporation|corp|co)\.?$", "", company.strip(), flags=re.I)
     return re.sub(r"[^a-z0-9]", "", name.lower()) in FORTUNE_NAMES
 
@@ -235,7 +237,7 @@ def find_sector(company, title, text):
     pharma, care = count_words(PHARMA_WORDS, low), count_words(CARE_WORDS, low)
     if re.search(r"pharma|therapeutics|biotech|biosciences|life sciences|clinical research|oncology", name) or pharma >= 3 and pharma >= care:
         return "pharma"
-    if re.search(r"health|medic|hospital|clinic|patient|dental|blue ?cross|payer", name) or care >= 4:
+    if re.search(r"health|medic|hospital|clinic|patient|dental|blue ?cross|payer|natera", name) or care >= 4:
         return "healthcare"
     return "technology" if count_words(TECH_WORDS, low) >= 3 else "other"
 
@@ -251,7 +253,7 @@ def is_digital(title, text):
 
 def which_resume(title, sector):
     t = title.lower()
-    if re.search(r"forward[- ]deployed|client partner|implementation|solutions?\b", t):
+    if re.search(r"forward[- ]deployed|client partner|implementation", t):
         return "Forward Deployed PM / Client Partner"
     if re.search(r"business (process )?transformation|business (systems )?analy", t):
         return "BA Leader"
@@ -573,7 +575,7 @@ def search_board():
             for item in found:
                 posted = datetime.fromtimestamp(item.get("pubDate") or 0).date().isoformat()
                 newest_on_page = max(newest_on_page, posted)
-                title, link = item.get("title") or "", item.get("applicationLink") or item.get("guid")
+                title, link = html.unescape(item.get("title") or ""), item.get("applicationLink") or item.get("guid")
                 key = item.get("guid") or link
                 if not link or key in seen:
                     continue
@@ -583,7 +585,7 @@ def search_board():
                 if (item.get("expiryDate") or 9e12) < time.time():
                     continue
                 text = plain_text(item.get("description"))
-                company = item.get("companyName") or "Unknown company"
+                company = html.unescape(item.get("companyName") or "Unknown company")
                 # This board lists only remote jobs, but some ads still describe office days
                 remote = "no" if OFFICE_TEXT.search(text) else "maybe" if HYBRID_DAYS.search(text) else "yes"
                 job = {"title": title, "company": company,
