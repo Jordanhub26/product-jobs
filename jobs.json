@@ -1,247 +1,233 @@
 {
- "searched": "2026-12-24T16:28:35+00:00",
+ "searched": "2026-12-24T22:21:05+00:00",
  "began": "2026-12-23T16:43:29+00:00",
  "days": 7,
- "problems": [
-  {
-   "name": "Gilead Sciences",
-   "why": "the site asked the search to slow down"
-  }
- ],
+ "problems": [],
  "extra": [],
  "sources": {
   "Himalayas": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Molina Healthcare": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "AcuityMD": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Ambience Healthcare": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Ascertain": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Care Access": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "CertifyOS": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Clarium": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Collective Health": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Doctronic": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Flatiron Health": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Fullscript": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Included Health": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Iterative Health": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Komodo Health": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Maven Clinic": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Natera": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "NeueHealth": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Omada Health": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Oscar Health": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Parachute Health": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Veeva": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Zocdoc": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Airbnb": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Assured": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Cresta": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Experian": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "GitLab": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Glean": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Instacart": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Lattice": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Samsara": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "ServiceTrade": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Tribe AI": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Upstart": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Vanta": {
-   "ok": "2026-12-24T16:28:35+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
-  "Amgen": {
-   "ok": "2026-12-23T18:42:23+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
-   "why": "the site asked the search to slow down"
-  },
-  "IQVIA": {
-   "ok": "2026-12-23T18:42:23+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
-   "why": "the site asked the search to slow down"
-  },
   "Gilead Sciences": {
-   "tried": "2026-12-23T22:21:56+00:00",
-   "why": "the site asked the search to slow down"
+   "tried": "2026-12-24T22:21:05+00:00",
+   "why": "",
+   "ok": "2026-12-24T22:21:05+00:00"
   },
   "Regeneron": {
-   "ok": "2026-12-23T22:21:56+00:00",
-   "tried": "2026-12-23T22:21:56+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Biogen": {
    "ok": "2026-12-23T22:21:56+00:00",
-   "tried": "2026-12-23T22:21:56+00:00",
-   "why": ""
+   "tried": "2026-12-24T22:21:05+00:00",
+   "why": "the site asked the search to slow down"
   },
   "McKesson": {
-   "ok": "2026-12-23T22:21:56+00:00",
-   "tried": "2026-12-23T22:21:56+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Cencora": {
-   "ok": "2026-12-23T22:21:56+00:00",
-   "tried": "2026-12-23T22:21:56+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Thermo Fisher Scientific": {
    "ok": "2026-12-23T22:21:56+00:00",
-   "tried": "2026-12-23T22:21:56+00:00",
-   "why": ""
+   "tried": "2026-12-24T22:21:05+00:00",
+   "why": "the site asked the search to slow down"
   },
   "Cardinal Health": {
-   "ok": "2026-12-23T22:21:56+00:00",
-   "tried": "2026-12-23T22:21:56+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Labcorp": {
-   "ok": "2026-12-23T22:21:56+00:00",
-   "tried": "2026-12-23T22:21:56+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "Abbott": {
-   "ok": "2026-12-23T22:21:56+00:00",
-   "tried": "2026-12-23T22:21:56+00:00",
+   "ok": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
   },
   "GE HealthCare": {
@@ -328,6 +314,16 @@
    "ok": "2026-12-24T10:35:57+00:00",
    "tried": "2026-12-24T10:35:57+00:00",
    "why": ""
+  },
+  "Amgen": {
+   "ok": "2026-12-23T18:42:23+00:00",
+   "tried": "2026-12-24T16:28:35+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "IQVIA": {
+   "ok": "2026-12-23T18:42:23+00:00",
+   "tried": "2026-12-24T16:28:35+00:00",
+   "why": "the site asked the search to slow down"
   }
  },
  "rules": "dbc3992d20",
@@ -686,27 +682,6 @@
    "match": false,
    "found": "2026-12-23T16:43:29+00:00"
   },
-  "avaya|seniorproductmanagerindustrysolutionsaivirtualus": {
-   "title": "Senior Product Manager - Industry Solutions & AI (Virtual, US)",
-   "company": "Avaya",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/avaya/jobs/senior-product-manager-industry-solutions-ai-virtual-us?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": 187800,
-   "pay_high": 187800,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
   "aledade|seniortechnicalproductmanagercareprograms": {
    "title": "Senior Technical Product Manager, Care Programs",
    "company": "Aledade",
@@ -921,29 +896,6 @@
    "pay_low": null,
    "pay_high": null,
    "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "merceradvisors|seniorproductmanagercustodianplatforms": {
-   "title": "Senior Product Manager, Custodian Platforms",
-   "company": "Mercer Advisors",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/mercer-advisors/jobs/senior-product-manager-custodian-platforms?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "other",
-   "pay_low": 140000,
-   "pay_high": 165000,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
    "resume": "AI Digital PM",
    "out": [],
    "only": [],
@@ -1865,27 +1817,6 @@
    "match": false,
    "found": "2026-12-23T18:42:23+00:00"
   },
-  "avaya|principalproductmanagerdatastrategypartnershipsvirtualus": {
-   "title": "Principal Product Manager, Data Strategy & Partnerships (virtual, US)",
-   "company": "Avaya",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/avaya/jobs/principal-product-manager-data-strategy-partnerships-virtual-us?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": 234100,
-   "pay_high": 234100,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
   "akamaitechnologies|principalproductmanagerlead": {
    "title": "Principal Product Manager Lead",
    "company": "Akamai Technologies",
@@ -2578,30 +2509,6 @@
    "match": false,
    "found": "2026-12-24T10:35:57+00:00"
   },
-  "afresh|productmanager": {
-   "title": "Product Manager",
-   "company": "Afresh",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/afresh/jobs/product-manager?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "technology",
-   "pay_low": 143000,
-   "pay_high": 193000,
-   "notes": [
-    "Ad asks for a coding or engineering background",
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-24T10:35:57+00:00"
-  },
   "highmark|productmanagercustomersegmentation|J286830": {
    "title": "Product Manager \u2013 Customer Segmentation",
    "company": "Highmark Health",
@@ -2836,6 +2743,113 @@
    "listed": [],
    "match": false,
    "found": "2026-12-24T16:28:35+00:00"
+  },
+  "kooth|seniorproductmanagerplatform": {
+   "title": "Senior Product Manager, Platform",
+   "company": "Kooth",
+   "place": "Remote: United States",
+   "posted": "2026-12-24",
+   "link": "https://himalayas.app/companies/kooth/jobs/senior-product-manager-platform?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": 175000,
+   "pay_high": 175000,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-24T22:21:05+00:00"
+  },
+  "hubsync|seniormanagerproductcontentmarketing": {
+   "title": "Senior Manager, Product & Content Marketing",
+   "company": "HubSync",
+   "place": "Remote: United States",
+   "posted": "2026-12-24",
+   "link": "https://himalayas.app/companies/hubsync/jobs/senior-manager-product-content-marketing?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "other",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-24T22:21:05+00:00"
+  },
+  "reallygreatreading|projectmanagerproductportfoliooperations": {
+   "title": "Project Manager, Product Portfolio & Operations",
+   "company": "Really Great Reading",
+   "place": "Remote: Canada, United States",
+   "posted": "2026-12-24",
+   "link": "https://himalayas.app/companies/really-great-reading/jobs/project-manager-product-portfolio-operations?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-24T22:21:05+00:00"
+  },
+  "pointclickcare|srproductmanagerrevenuecyclemanagement": {
+   "title": "Sr. Product Manager - Revenue Cycle Management",
+   "company": "PointClickCare",
+   "place": "Remote: United States",
+   "posted": "2026-12-24",
+   "link": "https://himalayas.app/companies/pointclickcare/jobs/sr-product-manager-revenue-cycle-management?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": true,
+   "sector": "technology",
+   "pay_low": 132400,
+   "pay_high": 165500,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-24T22:21:05+00:00"
+  },
+  "reallygreatreading|productmanagercommercializationnova": {
+   "title": "Product Manager, Commercialization (Nova)",
+   "company": "Really Great Reading",
+   "place": "Remote: Canada, United States",
+   "posted": "2026-12-24",
+   "link": "https://himalayas.app/companies/really-great-reading/jobs/product-manager-commercialization-nova?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-24T22:21:05+00:00"
   }
  }
 }
