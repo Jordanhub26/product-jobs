@@ -1,194 +1,298 @@
 {
- "searched": "2026-12-24T22:21:05+00:00",
+ "searched": "2026-12-25T10:27:58+00:00",
  "began": "2026-12-23T16:43:29+00:00",
  "days": 7,
- "problems": [],
+ "problems": [
+  {
+   "name": "Biogen",
+   "why": "the site asked the search to slow down"
+  },
+  {
+   "name": "Thermo Fisher Scientific",
+   "why": "the site asked the search to slow down"
+  }
+ ],
  "extra": [],
  "sources": {
   "Himalayas": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Molina Healthcare": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "AcuityMD": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Ambience Healthcare": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Ascertain": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Care Access": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "CertifyOS": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Clarium": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Collective Health": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Doctronic": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Flatiron Health": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Fullscript": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Included Health": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Iterative Health": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Komodo Health": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Maven Clinic": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Natera": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "NeueHealth": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Omada Health": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Oscar Health": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Parachute Health": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Veeva": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Zocdoc": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Airbnb": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Assured": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Cresta": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Experian": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "GitLab": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Glean": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Instacart": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Lattice": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Samsara": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "ServiceTrade": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Tribe AI": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Upstart": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Vanta": {
-   "ok": "2026-12-24T22:21:05+00:00",
-   "tried": "2026-12-24T22:21:05+00:00",
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "GE HealthCare": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Medtronic": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Pfizer": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Johnson & Johnson": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Merck": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Elevance Health": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "CVS Health / Aetna": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "The Cigna Group": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Humana": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Bristol Myers Squibb": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Centene": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Salesforce": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "athenahealth": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Highmark Health": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Allstate": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Capital One": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Zillow": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "Amgen": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
+   "why": ""
+  },
+  "IQVIA": {
+   "ok": "2026-12-25T10:27:58+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": ""
   },
   "Gilead Sciences": {
-   "tried": "2026-12-24T22:21:05+00:00",
+   "tried": "2026-12-25T10:27:58+00:00",
    "why": "",
-   "ok": "2026-12-24T22:21:05+00:00"
+   "ok": "2026-12-25T10:27:58+00:00"
   },
   "Regeneron": {
    "ok": "2026-12-24T22:21:05+00:00",
@@ -229,101 +333,6 @@
    "ok": "2026-12-24T22:21:05+00:00",
    "tried": "2026-12-24T22:21:05+00:00",
    "why": ""
-  },
-  "GE HealthCare": {
-   "ok": "2026-12-23T22:21:56+00:00",
-   "tried": "2026-12-23T22:21:56+00:00",
-   "why": ""
-  },
-  "Medtronic": {
-   "ok": "2026-12-23T22:21:56+00:00",
-   "tried": "2026-12-23T22:21:56+00:00",
-   "why": ""
-  },
-  "Pfizer": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "Johnson & Johnson": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "Merck": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "Elevance Health": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "CVS Health / Aetna": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "The Cigna Group": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "Humana": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "Bristol Myers Squibb": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "Centene": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "Salesforce": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "athenahealth": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "Highmark Health": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "Allstate": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "Capital One": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "Zillow": {
-   "ok": "2026-12-24T10:35:57+00:00",
-   "tried": "2026-12-24T10:35:57+00:00",
-   "why": ""
-  },
-  "Amgen": {
-   "ok": "2026-12-23T18:42:23+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
-   "why": "the site asked the search to slow down"
-  },
-  "IQVIA": {
-   "ok": "2026-12-23T18:42:23+00:00",
-   "tried": "2026-12-24T16:28:35+00:00",
-   "why": "the site asked the search to slow down"
   }
  },
  "rules": "dbc3992d20",
@@ -434,7 +443,11 @@
   "e9bcc39688": "2026-12-24",
   "953af5e77f": "2026-12-24",
   "17ab542857": "2026-12-24",
-  "c1da1c559f": "2026-12-24"
+  "c1da1c559f": "2026-12-24",
+  "34a84d4cd0": "2026-12-25",
+  "b90bf76edc": "2026-12-25",
+  "5b346a3bf7": "2026-12-25",
+  "63f1759060": "2026-12-25"
  },
  "jobs": {
   "progressiveleasing|seniorproductmanagerdigitalselfservice": {
@@ -524,30 +537,6 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "highmark|seniorproductmanagerdigitalshoppingandenrollmentportfolio": {
-   "title": "Senior Product Manager - Digital Shopping and Enrollment Portfolio",
-   "company": "Highmark Health",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/highmark-health/jobs/senior-product-manager-digital-shopping-and-enrollment-portfolio?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "healthcare",
-   "pay_low": 102700,
-   "pay_high": 167900,
-   "notes": [
-    "Pay range starts below $165,000",
-    "Ad mentions 20% or more travel"
-   ],
-   "resume": "HCR (healthcare payer)",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
    "found": "2026-12-23T16:43:29+00:00"
   },
   "mirantis|seniorproductmanageraiinfrastructuremanagement": {
@@ -705,51 +694,6 @@
    "match": true,
    "found": "2026-12-23T16:43:29+00:00"
   },
-  "veevasystems|productmanagerveevaqmsai": {
-   "title": "Product Manager - Veeva QMS - AI",
-   "company": "Veeva Systems",
-   "place": "Remote: United States",
-   "posted": "2026-12-19",
-   "link": "https://himalayas.app/companies/veeva-systems/jobs/product-manager-veeva-qms-ai-4274397032?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "technology",
-   "pay_low": 75000,
-   "pay_high": 165000,
-   "notes": [
-    "Pay range starts below $165,000",
-    "Ad mentions 20% or more travel"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "mercury|staffproductmanagerbenefits": {
-   "title": "Staff Product Manager - Benefits",
-   "company": "Mercury",
-   "place": "Remote: Canada, United States",
-   "posted": "2026-12-19",
-   "link": "https://himalayas.app/companies/mercury/jobs/staff-product-manager-benefits?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": 239000,
-   "pay_high": 298800,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
   "mirantis|seniorproductmanageraiinferenceinfrastructure": {
    "title": "Senior Product Manager, AI Inference Infrastructure",
    "company": "Mirantis",
@@ -834,29 +778,6 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "gevernova|srstafftechnicalproductmanageraicollaborationwithinm365": {
-   "title": "Sr Staff Technical Product Manager - AI Collaboration within M365",
-   "company": "GE Vernova",
-   "place": "Remote: United States",
-   "posted": "2026-12-19",
-   "link": "https://himalayas.app/companies/ge-vernova/jobs/sr-staff-technical-product-manager-ai-collaboration-within-m365?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": true,
-   "wide": true,
-   "sector": "technology",
-   "pay_low": 120000,
-   "pay_high": 199900,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
    "found": "2026-12-23T16:43:29+00:00"
   },
   "nava|seniorprincipalproductmanager": {
@@ -1012,50 +933,6 @@
    "match": false,
    "found": "2026-12-23T16:43:29+00:00"
   },
-  "generaldynamicsinformationtechnology|seniorproductmanagersafe": {
-   "title": "Senior Product Manager (SAFe)",
-   "company": "General Dynamics Information Technology",
-   "place": "Remote: United States",
-   "posted": "2026-12-19",
-   "link": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/senior-product-manager-safe?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": true,
-   "wide": true,
-   "sector": "technology",
-   "pay_low": 130603,
-   "pay_high": 176697,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "powerfleet|seniorproductmanagertelematicsproductmanagementhardware": {
-   "title": "Senior Product Manager, Telematics Product Management \u2013 Hardware",
-   "company": "Powerfleet",
-   "place": "Remote: United States",
-   "posted": "2026-12-18",
-   "link": "https://himalayas.app/companies/powerfleet/jobs/senior-product-manager-telematics-product-management-hardware?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
   "trimble|srmanagerproductmanagementportfoliooperations": {
    "title": "Sr. Manager, Product Management & Portfolio Operations",
    "company": "Trimble",
@@ -1167,29 +1044,6 @@
    "match": false,
    "found": "2026-12-23T16:43:29+00:00"
   },
-  "cdw|aiforwarddeployedstrategistmanagingconsultantcustomerpod": {
-   "title": "AI Forward Deployed Strategist - Managing Consultant - Customer Pod",
-   "company": "CDW",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/cdw/jobs/ai-forward-deployed-strategist-managing-consultant-customer-pod?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": true,
-   "wide": true,
-   "sector": "technology",
-   "pay_low": 143913,
-   "pay_high": 201738,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "Forward Deployed PM / Client Partner",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
   "cardinal|managerproductmanagementkinaxiscoe|20192845": {
    "title": "Manager \u2013 Product Management \u2013 Kinaxis CoE",
    "company": "Cardinal Health",
@@ -1217,56 +1071,6 @@
    "match": false,
    "found": "2026-12-23T16:43:29+00:00"
   },
-  "cigna|aiproductbuilder|26015319": {
-   "title": "AI Product Builder",
-   "company": "The Cigna Group",
-   "place": "United States Work at Home",
-   "posted": "2026-12-17",
-   "link": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/AI-Product-Builder_26015319",
-   "source": "The Cigna Group",
-   "via": "Company careers site",
-   "fortune": true,
-   "sector": "healthcare",
-   "req": "26015319",
-   "closes": "",
-   "ad": "e3f3066270",
-   "wide": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "HCR (healthcare payer)",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "amgen|seniordigitalproductstrategyandinnovationmanagerai|R-257062": {
-   "title": "Senior Digital Product Strategy and Innovation Manager (AI)",
-   "company": "Amgen",
-   "place": "United States - Remote",
-   "posted": "2026-12-17",
-   "link": "https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Senior-Digital-Product-Strategy-and-Innovation-Manager--AI-_R-257062",
-   "source": "Amgen",
-   "via": "Company careers site",
-   "fortune": true,
-   "sector": "pharma",
-   "req": "R-257062",
-   "closes": "",
-   "ad": "a272f3bba6",
-   "wide": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions 12+ years of product experience"
-   ],
-   "resume": "PHLS (pharma)",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
   "accenture|productstrategyincubationlead": {
    "title": "Product Strategy & Incubation Lead",
    "company": "Accenture",
@@ -1284,29 +1088,6 @@
     "Pay range starts below $165,000"
    ],
    "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "accenture|productdeliveryevolutionlead": {
-   "title": "Product Delivery & Evolution Lead",
-   "company": "Accenture",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/accenture/jobs/product-delivery-evolution-lead?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "technology",
-   "pay_low": 112900,
-   "pay_high": 338300,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "Forward Deployed PM / Client Partner",
    "out": [],
    "only": [],
    "listed": [],
@@ -1626,27 +1407,6 @@
    "match": true,
    "found": "2026-12-23T18:42:23+00:00"
   },
-  "clubessential|seniorprogrammanageraitransformation": {
-   "title": "Senior Program Manager, AI Transformation",
-   "company": "Clubessential",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/clubessential/jobs/senior-program-manager-ai-transformation?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
   "fico|directorseniordirectorproductmanagementcollections": {
    "title": "Director/Senior Director - Product Management - Collections",
    "company": "FICO",
@@ -1691,69 +1451,6 @@
    "match": false,
    "found": "2026-12-23T18:42:23+00:00"
   },
-  "ethos|seniordirectorproductmanagementconsumerbottomfunnel": {
-   "title": "Senior Director, Product Management, Consumer (Bottom-Funnel)",
-   "company": "Ethos",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/ethos/jobs/senior-director-product-management-consumer-bottom-funnel?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": 211000,
-   "pay_high": 373000,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "arkestro|directorproduct": {
-   "title": "Director, Product",
-   "company": "Arkestro",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/arkestro/jobs/director-product?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": 210000,
-   "pay_high": 250000,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "cookunity|directorofproductmarketplace": {
-   "title": "Director of Product, Marketplace",
-   "company": "CookUnity",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/cookunity/jobs/director-of-product-marketplace?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": 230000,
-   "pay_high": 280000,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
   "nscale|principaltechnicalproductmanagerdeploymentautomation": {
    "title": "Principal Technical Product Manager, Deployment Automation",
    "company": "Nscale",
@@ -1773,92 +1470,6 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "soloio|principalproductmanager": {
-   "title": "Principal Product Manager",
-   "company": "solo.io",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/solo-io/jobs/principal-product-manager?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "paynearme|principalproductmanagerdatainsights": {
-   "title": "Principal Product Manager, Data & Insights",
-   "company": "PayNearMe",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/paynearme/jobs/principal-product-manager-data-insights?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": 220000,
-   "pay_high": 265000,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "akamaitechnologies|principalproductmanagerlead": {
-   "title": "Principal Product Manager Lead",
-   "company": "Akamai Technologies",
-   "place": "Remote: United States",
-   "posted": "2026-12-19",
-   "link": "https://himalayas.app/companies/akamai-technologies/jobs/principal-product-manager-lead?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": 159600,
-   "pay_high": 287400,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "bmcsoftware|principaloutboundproductmanageraiagenticautomationremote": {
-   "title": "Principal Outbound Product Manager - AI / Agentic Automation - Remote",
-   "company": "BMC Software",
-   "place": "Remote: United States",
-   "posted": "2026-12-18",
-   "link": "https://himalayas.app/companies/bmc-software/jobs/principal-outbound-product-manager-ai-agentic-automation-remote?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
    "found": "2026-12-23T18:42:23+00:00"
   },
   "tailscale|groupproductmanageronprem": {
@@ -2062,27 +1673,6 @@
    "match": false,
    "found": "2026-12-23T18:42:23+00:00"
   },
-  "cerence|senioroperationsmanagerproductandtechnology": {
-   "title": "Senior Operations Manager, Product and Technology",
-   "company": "Cerence",
-   "place": "Remote: Ireland, United Kingdom, United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/cerence/jobs/senior-operations-manager-product-and-technology?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
   "veeva|productmanagerveevaqmsai|218d7689-396d-4254-acbd-2de4d8ab8ffc": {
    "title": "Product Manager - Veeva QMS - AI",
    "company": "Veeva",
@@ -2130,30 +1720,6 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "samsara|appliedproductmanageraiagents|8439071": {
-   "title": "Applied Product Manager, AI Agents",
-   "company": "Samsara",
-   "place": "Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - SF Bay Area",
-   "posted": "2026-12-17",
-   "link": "https://www.samsara.com/company/careers/roles/8439071?gh_jid=8439071",
-   "source": "Samsara",
-   "via": "Company careers site",
-   "fortune": false,
-   "sector": "technology",
-   "req": "8439071",
-   "wide": true,
-   "pay_low": 100257,
-   "pay_high": 168500,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
    "found": "2026-12-23T18:42:23+00:00"
   },
   "smartsheet|seniorproductmanagerifinanceprocurementsystemsremoteeligible": {
@@ -2205,27 +1771,6 @@
    "match": true,
    "found": "2026-12-23T22:21:56+00:00"
   },
-  "cresta|strategicteamleadforwarddeployedproductmanagement": {
-   "title": "Strategic Team Lead, Forward-Deployed Product Management",
-   "company": "Cresta",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/cresta/jobs/strategic-team-lead-forward-deployed-product-management?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": 270000,
-   "pay_high": 300000,
-   "notes": [],
-   "resume": "Forward Deployed PM / Client Partner",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-24T10:35:57+00:00"
-  },
   "payabli|principalproductmanagerpayin": {
    "title": "Principal Product Manager, PayIn",
    "company": "Payabli",
@@ -2245,27 +1790,6 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-24T10:35:57+00:00"
-  },
-  "bjak|technicalproductmanageraifinance": {
-   "title": "Technical Product Manager - AI Finance",
-   "company": "Bjak",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/bjak/jobs/technical-product-manager-ai-finance-6470146119?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
    "found": "2026-12-24T10:35:57+00:00"
   },
   "elation|staffproductmanagerrevenuecycle": {
@@ -2354,50 +1878,6 @@
    "match": false,
    "found": "2026-12-24T10:35:57+00:00"
   },
-  "natera|srproductmanagerbilling": {
-   "title": "Sr Product Manager, Billing",
-   "company": "Natera",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/natera/jobs/sr-product-manager-billing?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "healthcare",
-   "pay_low": 140600,
-   "pay_high": 175700,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "HCR (healthcare payer)",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-24T10:35:57+00:00"
-  },
-  "rapidai|seniorproductmanager": {
-   "title": "Senior Product Manager",
-   "company": "RapidAI",
-   "place": "Remote: United States",
-   "posted": "2026-12-22",
-   "link": "https://himalayas.app/companies/rapidai/jobs/senior-product-manager?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "healthcare",
-   "pay_low": 180000,
-   "pay_high": 200000,
-   "notes": [],
-   "resume": "HCR (healthcare payer)",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-24T10:35:57+00:00"
-  },
   "leagueapps|seniorproductmanager": {
    "title": "Senior Product Manager",
    "company": "LeagueApps",
@@ -2484,109 +1964,6 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-24T10:35:57+00:00"
-  },
-  "fundingo|productowner": {
-   "title": "Product Owner",
-   "company": "FUNDINGO",
-   "place": "Remote: United States",
-   "posted": "2026-12-17",
-   "link": "https://himalayas.app/companies/fundingo/jobs/product-owner?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "technology",
-   "pay_low": 130000,
-   "pay_high": 170000,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-24T10:35:57+00:00"
-  },
-  "highmark|productmanagercustomersegmentation|J286830": {
-   "title": "Product Manager \u2013 Customer Segmentation",
-   "company": "Highmark Health",
-   "place": "PA, Working at Home - Pennsylvania",
-   "posted": "2026-12-17",
-   "link": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Product-Manager---Customer-Segmentation_J286830",
-   "source": "Highmark Health",
-   "via": "Company careers site",
-   "fortune": false,
-   "sector": "healthcare",
-   "req": "J286830",
-   "closes": "",
-   "ad": "8410da3777",
-   "wide": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions 20% or more travel"
-   ],
-   "resume": "HCR (healthcare payer)",
-   "out": [],
-   "only": [],
-   "listed": [
-    "PA"
-   ],
-   "match": false,
-   "found": "2026-12-24T10:35:57+00:00"
-  },
-  "highmark|productmanagermedicareshoppingandenrollment|J292834": {
-   "title": "Product Manager - Medicare Shopping and Enrollment",
-   "company": "Highmark Health",
-   "place": "PA, Working at Home - Pennsylvania; MD, Working at Home - Maryland; WA, Working at Home - Washington; NC, Working at Home - N Carolina and 47 more",
-   "posted": "2026-12-17",
-   "link": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Product-Manager---Digital-Shopping-and-Enrollment-Portfolio_J292834",
-   "source": "Highmark Health",
-   "via": "Company careers site",
-   "fortune": false,
-   "sector": "healthcare",
-   "req": "J292834",
-   "closes": "",
-   "ad": "afdce3071e",
-   "wide": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions 20% or more travel"
-   ],
-   "resume": "HCR (healthcare payer)",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-24T10:35:57+00:00"
-  },
-  "highmark|seniorproductmanagermedicareshoppingandenrollment|J292829": {
-   "title": "Senior Product Manager - Medicare Shopping and Enrollment",
-   "company": "Highmark Health",
-   "place": "PA, Working at Home - Pennsylvania; MD, Working at Home - Maryland; WA, Working at Home - Washington; NC, Working at Home - N Carolina and 47 more",
-   "posted": "2026-12-17",
-   "link": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Senior-Product-Manager---Digital-Shopping-and-Enrollment-Portfolio_J292829",
-   "source": "Highmark Health",
-   "via": "Company careers site",
-   "fortune": false,
-   "sector": "healthcare",
-   "req": "J292829",
-   "closes": "",
-   "ad": "cb5d3ff7c7",
-   "wide": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions 20% or more travel"
-   ],
-   "resume": "HCR (healthcare payer)",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
    "found": "2026-12-24T10:35:57+00:00"
   },
   "zillow|principalproductmanagerrentallistings|P751113": {
@@ -2722,28 +2099,6 @@
    "match": false,
    "found": "2026-12-24T16:28:35+00:00"
   },
-  "instacart|seniorproductmanagerorderquality|8499296": {
-   "title": "Senior Product Manager - Order Quality",
-   "company": "Instacart",
-   "place": "Remote - United States",
-   "posted": "2026-12-17",
-   "link": "https://instacart.careers/job/?gh_jid=8499296",
-   "source": "Instacart",
-   "via": "Company careers site",
-   "fortune": false,
-   "sector": "technology",
-   "req": "8499296",
-   "wide": false,
-   "pay_low": 194000,
-   "pay_high": 204500,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-24T16:28:35+00:00"
-  },
   "kooth|seniorproductmanagerplatform": {
    "title": "Senior Product Manager, Platform",
    "company": "Kooth",
@@ -2850,6 +2205,386 @@
    "listed": [],
    "match": false,
    "found": "2026-12-24T22:21:05+00:00"
+  },
+  "b5recruiting|seniorproductmanager": {
+   "title": "Senior Product Manager",
+   "company": "B5 Recruiting",
+   "place": "Remote: United States",
+   "posted": "2026-12-25",
+   "link": "https://himalayas.app/companies/b5-recruiting/jobs/senior-product-manager?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [
+    "Ad mentions 20% or more travel"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "avanade|manageraiproductstrategyinnovation": {
+   "title": "Manager, AI Product Strategy & Innovation",
+   "company": "Avanade",
+   "place": "Remote: United States",
+   "posted": "2026-12-24",
+   "link": "https://himalayas.app/companies/avanade/jobs/manager-ai-product-strategy-innovation?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": true,
+   "sector": "technology",
+   "pay_low": 130000,
+   "pay_high": 200000,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "wolterskluwer|leadtechnologyproductmanagerpatientaiworkflows": {
+   "title": "Lead Technology Product Manager - Patient AI Workflows",
+   "company": "Wolters Kluwer",
+   "place": "Remote: United States",
+   "posted": "2026-12-25",
+   "link": "https://himalayas.app/companies/wolters-kluwer/jobs/lead-technology-product-manager-patient-ai-workflows?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": true,
+   "sector": "healthcare",
+   "pay_low": 128900,
+   "pay_high": 226050,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "HCR (healthcare payer)",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "preveil|seniorproductmanageradminexperienceandidentity": {
+   "title": "Senior Product Manager, Admin Experience and Identity",
+   "company": "PreVeil",
+   "place": "Remote: United States",
+   "posted": "2026-12-25",
+   "link": "https://himalayas.app/companies/preveil/jobs/senior-product-manager-admin-experience-and-identity?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": 155000,
+   "pay_high": 210000,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "ecp|directorproductmanagement": {
+   "title": "Director, Product Management",
+   "company": "ECP",
+   "place": "Remote: United States",
+   "posted": "2026-12-25",
+   "link": "https://himalayas.app/companies/ecp/jobs/director-product-management?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "other",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [
+    "Ad mentions 20% or more travel"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "preveil|principalproductmanagercollaborationproductivity": {
+   "title": "Principal Product Manager, Collaboration & Productivity",
+   "company": "PreVeil",
+   "place": "Remote: United States",
+   "posted": "2026-12-25",
+   "link": "https://himalayas.app/companies/preveil/jobs/principal-product-manager-collaboration-productivity?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": 175000,
+   "pay_high": 240000,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "ecp|seniorproductmanagerplatform": {
+   "title": "Senior Product Manager, Platform",
+   "company": "ECP",
+   "place": "Remote: United States",
+   "posted": "2026-12-25",
+   "link": "https://himalayas.app/companies/ecp/jobs/senior-product-manager-platform?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "loop|seniorproductmanager": {
+   "title": "Senior Product Manager",
+   "company": "Loop",
+   "place": "Remote: United States",
+   "posted": "2026-12-25",
+   "link": "https://himalayas.app/companies/loopreturns/jobs/senior-product-manager?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": true,
+   "sector": "other",
+   "pay_low": 150000,
+   "pay_high": 200000,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "docuvera|productmanagerepiregulatorylabeling": {
+   "title": "Product Manager (ePI Regulatory Labeling)",
+   "company": "Docuvera",
+   "place": "Remote: United States",
+   "posted": "2026-12-25",
+   "link": "https://himalayas.app/companies/docuvera/jobs/product-manager-epi-regulatory-labeling?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "pharma",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "resume": "PHLS (pharma)",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "veevasystems|technicalproductmanageraipromomatscommercialcontent": {
+   "title": "Technical Product Manager (AI) - PromoMats - Commercial Content",
+   "company": "Veeva Systems",
+   "place": "Remote: United States",
+   "posted": "2026-12-24",
+   "link": "https://himalayas.app/companies/veeva-systems/jobs/technical-product-manager-ai-promomats-commercial-content-9049379555?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": true,
+   "sector": "technology",
+   "pay_low": 75000,
+   "pay_high": 165000,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "corpay|productowneragentsandai": {
+   "title": "Product Owner Agents and AI",
+   "company": "Corpay",
+   "place": "Remote: United States",
+   "posted": "2026-12-24",
+   "link": "https://himalayas.app/companies/corpay/jobs/product-owner-agents-and-ai?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "other",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "samsara|appliedproductmanageraiagents": {
+   "title": "Applied Product Manager, AI Agents",
+   "company": "Samsara",
+   "place": "Remote: United States",
+   "posted": "2026-12-19",
+   "link": "https://himalayas.app/companies/samsara/jobs/applied-product-manager-ai-agents?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": true,
+   "sector": "technology",
+   "pay_low": 100257,
+   "pay_high": 168500,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "avaya|seniorproductmanagerindustrysolutionsaivirtualus": {
+   "title": "Senior Product Manager - Industry Solutions & AI (Virtual, US)",
+   "company": "Avaya",
+   "place": "Remote: United States",
+   "posted": "2026-12-20",
+   "link": "https://himalayas.app/companies/avaya/jobs/senior-product-manager-industry-solutions-ai-virtual-us?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "other",
+   "pay_low": 187800,
+   "pay_high": 187800,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "merceradvisors|seniorproductmanagercustodianplatforms": {
+   "title": "Senior Product Manager, Custodian Platforms",
+   "company": "Mercer Advisors",
+   "place": "Remote: United States",
+   "posted": "2026-12-20",
+   "link": "https://himalayas.app/companies/mercer-advisors/jobs/senior-product-manager-custodian-platforms?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": true,
+   "sector": "other",
+   "pay_low": 140000,
+   "pay_high": 165000,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "instacart|seniorproductmanagerorderquality": {
+   "title": "Senior Product Manager - Order Quality",
+   "company": "Instacart",
+   "place": "Remote: United States",
+   "posted": "2026-12-20",
+   "link": "https://himalayas.app/companies/instacart/jobs/senior-product-manager-order-quality?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "other",
+   "pay_low": 184000,
+   "pay_high": 233000,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "achieve|srproductmanagerlendingmemberservices": {
+   "title": "Sr. Product Manager (Lending Member Services)",
+   "company": "Achieve",
+   "place": "Remote: United States",
+   "posted": "2026-12-19",
+   "link": "https://himalayas.app/companies/achieve/jobs/sr-product-manager-lending-member-services?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": true,
+   "sector": "other",
+   "pay_low": 150000,
+   "pay_high": 170000,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-25T10:27:58+00:00"
+  },
+  "imo|directorproductmanagement": {
+   "title": "Director, Product Management",
+   "company": "IMO Health",
+   "place": "Remote: United States",
+   "posted": "2026-12-24",
+   "link": "https://himalayas.app/companies/imo-health/jobs/director-product-management?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "healthcare",
+   "pay_low": 160000,
+   "pay_high": 200000,
+   "notes": [
+    "Pay range starts below $165,000",
+    "Ad mentions 20% or more travel"
+   ],
+   "resume": "HCR (healthcare payer)",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-25T10:27:58+00:00"
   }
  }
 }
