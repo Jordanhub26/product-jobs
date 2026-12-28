@@ -1,300 +1,279 @@
 {
- "searched": "2026-12-27T22:15:23+00:00",
+ "searched": "2026-12-28T10:33:49+00:00",
  "began": "2026-12-23T16:43:29+00:00",
  "days": 7,
  "problems": [
-  {
-   "name": "Biogen",
-   "why": "the site asked the search to slow down"
-  },
   {
    "name": "Pfizer",
    "why": "the site asked the search to slow down"
   },
   {
-   "name": "Johnson & Johnson",
+   "name": "Bristol Myers Squibb",
    "why": "the site asked the search to slow down"
   },
   {
-   "name": "Cardinal Health",
+   "name": "Regeneron",
+   "why": "the site asked the search to slow down"
+  },
+  {
+   "name": "Biogen",
+   "why": "the site asked the search to slow down"
+  },
+  {
+   "name": "Cencora",
    "why": "the site asked the search to slow down"
   }
  ],
  "extra": [],
  "sources": {
   "Himalayas": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Molina Healthcare": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "AcuityMD": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Ambience Healthcare": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Ascertain": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Care Access": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "CertifyOS": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Clarium": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Collective Health": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Doctronic": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Flatiron Health": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Fullscript": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Included Health": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Iterative Health": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Komodo Health": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Maven Clinic": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Natera": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "NeueHealth": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Omada Health": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Oscar Health": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Parachute Health": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Veeva": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Zocdoc": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Airbnb": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Assured": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Cresta": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Experian": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "GitLab": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Glean": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Instacart": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Lattice": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Samsara": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "ServiceTrade": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Tribe AI": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Upstart": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Vanta": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
-  },
-  "Bristol Myers Squibb": {
-   "ok": "2026-12-26T22:14:43+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
-   "why": "the site asked the search to slow down"
-  },
-  "Regeneron": {
-   "ok": "2026-12-26T22:14:43+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
-   "why": "the site asked the search to slow down"
-  },
-  "Biogen": {
-   "ok": "2026-12-26T10:16:04+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
-   "why": "the site asked the search to slow down"
-  },
-  "McKesson": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
-   "why": ""
-  },
-  "Cencora": {
-   "ok": "2026-12-26T22:14:43+00:00",
-   "tried": "2026-12-27T22:15:23+00:00",
-   "why": "the site asked the search to slow down"
   },
   "Pfizer": {
    "ok": "2026-12-26T16:15:12+00:00",
-   "tried": "2026-12-27T10:16:34+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": "the site asked the search to slow down"
   },
   "Johnson & Johnson": {
-   "ok": "2026-12-26T16:15:12+00:00",
-   "tried": "2026-12-27T10:16:34+00:00",
-   "why": "the site asked the search to slow down"
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
+   "why": ""
   },
   "Merck": {
-   "ok": "2026-12-27T10:16:34+00:00",
-   "tried": "2026-12-27T10:16:34+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Centene": {
-   "ok": "2026-12-27T10:16:34+00:00",
-   "tried": "2026-12-27T10:16:34+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Amgen": {
-   "ok": "2026-12-27T10:16:34+00:00",
-   "tried": "2026-12-27T10:16:34+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "IQVIA": {
-   "ok": "2026-12-27T10:16:34+00:00",
-   "tried": "2026-12-27T10:16:34+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Gilead Sciences": {
-   "tried": "2026-12-27T10:16:34+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": "",
-   "ok": "2026-12-27T10:16:34+00:00"
+   "ok": "2026-12-28T10:33:49+00:00"
   },
   "Thermo Fisher Scientific": {
-   "ok": "2026-12-27T10:16:34+00:00",
-   "tried": "2026-12-27T10:16:34+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Elevance Health": {
-   "ok": "2026-12-27T16:16:06+00:00",
-   "tried": "2026-12-27T16:16:06+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "CVS Health / Aetna": {
-   "ok": "2026-12-27T16:16:06+00:00",
-   "tried": "2026-12-27T16:16:06+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "The Cigna Group": {
-   "ok": "2026-12-27T16:16:06+00:00",
-   "tried": "2026-12-27T16:16:06+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Humana": {
-   "ok": "2026-12-27T16:16:06+00:00",
-   "tried": "2026-12-27T16:16:06+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Cardinal Health": {
-   "ok": "2026-12-26T16:15:12+00:00",
-   "tried": "2026-12-27T16:16:06+00:00",
-   "why": "the site asked the search to slow down"
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
+   "why": ""
   },
   "Labcorp": {
-   "ok": "2026-12-27T16:16:06+00:00",
-   "tried": "2026-12-27T16:16:06+00:00",
+   "ok": "2026-12-28T10:33:49+00:00",
+   "tried": "2026-12-28T10:33:49+00:00",
    "why": ""
   },
   "Abbott": {
@@ -341,6 +320,31 @@
    "ok": "2026-12-27T16:16:06+00:00",
    "tried": "2026-12-27T16:16:06+00:00",
    "why": ""
+  },
+  "Bristol Myers Squibb": {
+   "ok": "2026-12-26T22:14:43+00:00",
+   "tried": "2026-12-27T22:15:23+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "Regeneron": {
+   "ok": "2026-12-26T22:14:43+00:00",
+   "tried": "2026-12-27T22:15:23+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "Biogen": {
+   "ok": "2026-12-26T10:16:04+00:00",
+   "tried": "2026-12-27T22:15:23+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "McKesson": {
+   "ok": "2026-12-27T22:15:23+00:00",
+   "tried": "2026-12-27T22:15:23+00:00",
+   "why": ""
+  },
+  "Cencora": {
+   "ok": "2026-12-26T22:14:43+00:00",
+   "tried": "2026-12-27T22:15:23+00:00",
+   "why": "the site asked the search to slow down"
   }
  },
  "rules": "dbc3992d20",
@@ -456,7 +460,8 @@
   "b90bf76edc": "2026-12-25",
   "5b346a3bf7": "2026-12-25",
   "63f1759060": "2026-12-25",
-  "08c3d2c09a": "2026-12-27"
+  "08c3d2c09a": "2026-12-27",
+  "fce2a1cbd4": "2026-12-28"
  },
  "jobs": {
   "progressiveleasing|seniorproductmanagerdigitalselfservice": {
@@ -701,115 +706,6 @@
    "match": false,
    "found": "2026-12-23T16:43:29+00:00"
   },
-  "givedirectly|seniorproductmanager": {
-   "title": "Senior Product Manager",
-   "company": "GiveDirectly",
-   "place": "Remote: Cameroon, Canada, Colombia, Congo, The Democratic Republic of the, Germany, Ghana, Kenya, Malawi, Mozambique, Nigeria, Poland, Portugal, Rwanda, South Africa, Spain, Turkey, Uganda, United Kingdom, United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/givedirectly/jobs/senior-product-manager?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "centurylink|seniorleadproductownerremoteus": {
-   "title": "Senior Lead Product Owner (Remote, US)",
-   "company": "CenturyLink",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/centurylink/jobs/senior-lead-product-owner-remote-us?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": true,
-   "wide": true,
-   "sector": "technology",
-   "pay_low": 129639,
-   "pay_high": 170137,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "mrisoftware|seniorproductmanagerpublichousing": {
-   "title": "Senior Product Manager - Public Housing",
-   "company": "MRI Software",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/mri-software/jobs/senior-product-manager-public-housing?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "mrisoftware|seniorproductmanageraffordablehousing": {
-   "title": "Senior Product Manager - Affordable Housing",
-   "company": "MRI Software",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/mri-software/jobs/senior-product-manager-affordable-housing?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "motive|srproductmanagerconnecteddevices": {
-   "title": "Sr Product Manager - Connected Devices",
-   "company": "Motive",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/motive/jobs/sr-product-manager-connected-devices?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "technology",
-   "pay_low": 150000,
-   "pay_high": 200000,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
   "broadcastmusic|technicalproductowner": {
    "title": "Technical Product Owner",
    "company": "Broadcast Music, Inc.",
@@ -923,29 +819,6 @@
    "match": false,
    "found": "2026-12-23T18:42:23+00:00"
   },
-  "salasobrien|dataaiproductowner": {
-   "title": "Data & AI Product Owner",
-   "company": "Salas O'Brien",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/salas-o-x27-brien/jobs/data-ai-product-owner?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": 160000,
-   "pay_high": 200000,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
   "legence|corporateaitransformationlead": {
    "title": "Corporate AI Transformation Lead",
    "company": "Legence",
@@ -963,27 +836,6 @@
     "Pay range starts below $165,000"
    ],
    "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "brillio|forwarddeployedstrategistr01572124": {
-   "title": "Forward Deployed Strategist - R01572124",
-   "company": "Brillio",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/brillio/jobs/forward-deployed-strategist-r01572124?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": 170000,
-   "pay_high": 230000,
-   "notes": [],
-   "resume": "Forward Deployed PM / Client Partner",
    "out": [],
    "only": [],
    "listed": [],
@@ -1012,117 +864,6 @@
    "only": [],
    "listed": [],
    "match": true,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "stripe|aitransformationleadmarketing": {
-   "title": "AI Transformation Lead, Marketing",
-   "company": "Stripe",
-   "place": "Remote: Canada, United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/stripe/jobs/ai-transformation-lead-marketing-8873128504?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "nextpower|emsscadaotcsproductowner": {
-   "title": "EMS SCADA OT-CS Product Owner",
-   "company": "Nextpower",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/nextpower/jobs/ems-scada-ot-cs-product-owner?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions 20% or more travel"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "northropgrumman|srprincipalagileproductowner": {
-   "title": "Sr. Principal Agile Product Owner",
-   "company": "Northrop Grumman",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/northrop-grumman/jobs/sr-principal-agile-product-owner-2192311760?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "other",
-   "pay_low": 134000,
-   "pay_high": 201000,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "lumentechnologies|seniorleadproductowner": {
-   "title": "Senior Lead Product Owner",
-   "company": "Lumen Technologies",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/lumen-technologies/jobs/senior-lead-product-owner?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": true,
-   "wide": true,
-   "sector": "technology",
-   "pay_low": 129639,
-   "pay_high": 170137,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "sumitomomitsuibanking|apiproductmanagercharlottencus28202": {
-   "title": "API Product Manager (Charlotte, NC, US, 28202)",
-   "company": "Sumitomo Mitsui Banking Corporation",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/sumitomo-mitsui-banking-corporation/jobs/api-product-manager-charlotte-nc-us-28202?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
    "found": "2026-12-23T18:42:23+00:00"
   },
   "gitlab|staffproductmanagersecretsmanager|8993229002": {
@@ -1697,71 +1438,6 @@
    "match": true,
    "found": "2026-12-25T10:27:58+00:00"
   },
-  "avaya|seniorproductmanagerindustrysolutionsaivirtualus": {
-   "title": "Senior Product Manager - Industry Solutions & AI (Virtual, US)",
-   "company": "Avaya",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/avaya/jobs/senior-product-manager-industry-solutions-ai-virtual-us?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": 187800,
-   "pay_high": 187800,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-25T10:27:58+00:00"
-  },
-  "merceradvisors|seniorproductmanagercustodianplatforms": {
-   "title": "Senior Product Manager, Custodian Platforms",
-   "company": "Mercer Advisors",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/mercer-advisors/jobs/senior-product-manager-custodian-platforms?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "other",
-   "pay_low": 140000,
-   "pay_high": 165000,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-25T10:27:58+00:00"
-  },
-  "instacart|seniorproductmanagerorderquality": {
-   "title": "Senior Product Manager - Order Quality",
-   "company": "Instacart",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/instacart/jobs/senior-product-manager-order-quality?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": 184000,
-   "pay_high": 233000,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-25T10:27:58+00:00"
-  },
   "imo|directorproductmanagement": {
    "title": "Director, Product Management",
    "company": "IMO Health",
@@ -2035,27 +1711,53 @@
    "match": true,
    "found": "2026-12-27T16:16:06+00:00"
   },
-  "instacart|seniorprincipalproductmanagerconsumer|8506347": {
+  "instacart|seniorprincipalproductmanagerconsumer|8506345": {
    "title": "Senior/Principal Product Manager - Consumer",
    "company": "Instacart",
-   "place": "Remote - United States",
+   "place": "United States - Remote; Remote - United States",
    "posted": "2026-12-21",
-   "link": "https://instacart.careers/job/?gh_jid=8506347",
+   "link": "https://instacart.careers/job/?gh_jid=8506345",
    "source": "Instacart",
    "via": "Company careers site",
    "fortune": false,
    "sector": "technology",
-   "req": "8506347",
+   "req": "8506345",
    "wide": false,
-   "pay_low": 194000,
-   "pay_high": 235500,
+   "pay_low": 184000,
+   "pay_high": 264000,
    "notes": [],
    "resume": "AI Digital PM",
    "out": [],
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-27T22:15:23+00:00"
+   "found": "2026-12-28T10:33:49+00:00"
+  },
+  "humana|associatedirectorproductmanagementmedicaid|R-438685": {
+   "title": "Associate Director, Product Management (Medicaid)",
+   "company": "Humana",
+   "place": "Remote Nationwide",
+   "posted": "2026-12-28",
+   "link": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Associate-Director--Product-Management--Medicaid-_R-438685",
+   "source": "Humana",
+   "via": "Company careers site",
+   "fortune": true,
+   "sector": "healthcare",
+   "req": "R-438685",
+   "closes": "2027-03-27",
+   "ad": "0abf619598",
+   "wide": true,
+   "pay_low": 138900,
+   "pay_high": 191000,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "HCR (healthcare payer)",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-28T10:33:49+00:00"
   }
  }
 }
