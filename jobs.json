@@ -1,12 +1,8 @@
 {
- "searched": "2026-12-29T16:30:14+00:00",
+ "searched": "2026-12-29T22:16:21+00:00",
  "began": "2026-12-23T16:43:29+00:00",
  "days": 7,
  "problems": [
-  {
-   "name": "Biogen",
-   "why": "the site asked the search to slow down"
-  },
   {
    "name": "McKesson",
    "why": "the site asked the search to slow down"
@@ -15,233 +11,213 @@
  "extra": [],
  "sources": {
   "Himalayas": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Molina Healthcare": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "AcuityMD": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Ambience Healthcare": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Ascertain": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Care Access": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "CertifyOS": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Clarium": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Collective Health": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Doctronic": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Flatiron Health": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Fullscript": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Included Health": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Iterative Health": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Komodo Health": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Maven Clinic": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Natera": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "NeueHealth": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Omada Health": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Oscar Health": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Parachute Health": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Veeva": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Zocdoc": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Airbnb": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Assured": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Cresta": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Experian": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "GitLab": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Glean": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Instacart": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Lattice": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Samsara": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "ServiceTrade": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Tribe AI": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Upstart": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Vanta": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
-  },
-  "Allstate": {
-   "ok": "2026-12-28T16:32:09+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
-   "why": "the site asked the search to slow down"
-  },
-  "Capital One": {
-   "ok": "2026-12-29T16:30:14+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
-   "why": ""
-  },
-  "Zillow": {
-   "ok": "2026-12-28T16:32:09+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
-   "why": "the site asked the search to slow down"
-  },
-  "Pfizer": {
-   "ok": "2026-12-28T22:22:23+00:00",
-   "tried": "2026-12-29T16:30:14+00:00",
-   "why": "the site asked the search to slow down"
   },
   "Johnson & Johnson": {
    "ok": "2026-12-28T22:22:23+00:00",
-   "tried": "2026-12-28T22:22:23+00:00",
-   "why": ""
+   "tried": "2026-12-29T22:16:21+00:00",
+   "why": "the site asked the search to slow down"
   },
   "Merck": {
-   "ok": "2026-12-28T22:22:23+00:00",
-   "tried": "2026-12-28T22:22:23+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "Elevance Health": {
-   "ok": "2026-12-28T22:22:23+00:00",
-   "tried": "2026-12-28T22:22:23+00:00",
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": ""
   },
   "CVS Health / Aetna": {
    "ok": "2026-12-28T22:22:23+00:00",
-   "tried": "2026-12-28T22:22:23+00:00",
-   "why": ""
+   "tried": "2026-12-29T22:16:21+00:00",
+   "why": "the site asked the search to slow down"
   },
   "Biogen": {
-   "ok": "2026-12-26T10:16:04+00:00",
-   "tried": "2026-12-28T22:22:23+00:00",
-   "why": "the site asked the search to slow down"
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
+   "why": ""
   },
   "McKesson": {
    "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-28T22:22:23+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": "the site asked the search to slow down"
   },
   "Cencora": {
@@ -333,6 +309,26 @@
    "ok": "2026-12-29T10:32:31+00:00",
    "tried": "2026-12-29T10:32:31+00:00",
    "why": ""
+  },
+  "Pfizer": {
+   "ok": "2026-12-28T22:22:23+00:00",
+   "tried": "2026-12-29T16:30:14+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "Allstate": {
+   "ok": "2026-12-28T16:32:09+00:00",
+   "tried": "2026-12-29T16:30:14+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "Capital One": {
+   "ok": "2026-12-29T16:30:14+00:00",
+   "tried": "2026-12-29T16:30:14+00:00",
+   "why": ""
+  },
+  "Zillow": {
+   "ok": "2026-12-28T16:32:09+00:00",
+   "tried": "2026-12-29T16:30:14+00:00",
+   "why": "the site asked the search to slow down"
   }
  },
  "rules": "dbc3992d20",
@@ -456,7 +452,8 @@
   "804c939693": "2026-12-28",
   "53decb7b01": "2026-12-28",
   "00f7cfba9a": "2026-12-29",
-  "79545afded": "2026-12-29"
+  "79545afded": "2026-12-29",
+  "6e0ba93f6f": "2026-12-29"
  },
  "jobs": {
   "progressiveleasing|seniorproductmanagerdigitalselfservice": {
@@ -565,27 +562,6 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "mirantis|technicalproductmanagermanagedkubernetesforaicloudsremoteintheus": {
-   "title": "Technical Product Manager, Managed Kubernetes for AI Clouds - remote in the US",
-   "company": "Mirantis",
-   "place": "Remote: United States",
-   "posted": "2026-12-22",
-   "link": "https://himalayas.app/companies/mirantis/jobs/technical-product-manager-managed-kubernetes-for-ai-clouds-remote-in-the-us?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
    "found": "2026-12-23T16:43:29+00:00"
   },
   "nava|seniorprincipalproductmanager": {
@@ -1256,27 +1232,6 @@
    "match": true,
    "found": "2026-12-25T10:27:58+00:00"
   },
-  "corpay|productowneragentsandai": {
-   "title": "Product Owner Agents and AI",
-   "company": "Corpay",
-   "place": "Remote: United States",
-   "posted": "2026-12-24",
-   "link": "https://himalayas.app/companies/corpay/jobs/product-owner-agents-and-ai?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-25T10:27:58+00:00"
-  },
   "imo|directorproductmanagement": {
    "title": "Director, Product Management",
    "company": "IMO Health",
@@ -1755,6 +1710,71 @@
    "listed": [],
    "match": true,
    "found": "2026-12-29T16:30:14+00:00"
+  },
+  "madisonreedhaircolorbar|directoraiproduct": {
+   "title": "Director, AI Product",
+   "company": "Madison Reed Hair Color Bar",
+   "place": "Remote: United States",
+   "posted": "2026-12-29",
+   "link": "https://himalayas.app/companies/madison-reed-hair-color-bar/jobs/director-ai-product?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": 200000,
+   "pay_high": 220000,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-29T22:16:21+00:00"
+  },
+  "walmartinternal|groupdirectorproductmanagementdeliveryexcellence": {
+   "title": "Group Director, Product Management - Delivery Excellence",
+   "company": "Walmart - Internal",
+   "place": "Remote: United States",
+   "posted": "2026-12-29",
+   "link": "https://himalayas.app/companies/walmart-com/jobs/group-director-product-management-delivery-excellence?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": true,
+   "wide": false,
+   "sector": "other",
+   "pay_low": 254000,
+   "pay_high": 481000,
+   "notes": [
+    "Ad mentions 17+ years of product experience"
+   ],
+   "resume": "Forward Deployed PM / Client Partner",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-29T22:16:21+00:00"
+  },
+  "momentivesoftware|principalproductmanager": {
+   "title": "Principal Product Manager",
+   "company": "Momentive Software",
+   "place": "Remote: United States",
+   "posted": "2026-12-29",
+   "link": "https://himalayas.app/companies/momentive-software/jobs/principal-product-manager?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-29T22:16:21+00:00"
   }
  }
 }
