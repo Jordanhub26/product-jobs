@@ -1,8 +1,28 @@
 {
- "searched": "2026-12-29T22:16:21+00:00",
+ "searched": "2026-12-30T10:29:12+00:00",
  "began": "2026-12-23T16:43:29+00:00",
  "days": 7,
  "problems": [
+  {
+   "name": "Pfizer",
+   "why": "the site asked the search to slow down"
+  },
+  {
+   "name": "Allstate",
+   "why": "the site asked the search to slow down"
+  },
+  {
+   "name": "Zillow",
+   "why": "the site asked the search to slow down"
+  },
+  {
+   "name": "Johnson & Johnson",
+   "why": "the site asked the search to slow down"
+  },
+  {
+   "name": "CVS Health / Aetna",
+   "why": "the site asked the search to slow down"
+  },
   {
    "name": "McKesson",
    "why": "the site asked the search to slow down"
@@ -11,229 +31,199 @@
  "extra": [],
  "sources": {
   "Himalayas": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Molina Healthcare": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "AcuityMD": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Ambience Healthcare": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Ascertain": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Care Access": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "CertifyOS": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Clarium": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Collective Health": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Doctronic": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Flatiron Health": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Fullscript": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Included Health": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Iterative Health": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Komodo Health": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Maven Clinic": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Natera": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "NeueHealth": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Omada Health": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Oscar Health": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Parachute Health": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Veeva": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Zocdoc": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Airbnb": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Assured": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Cresta": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Experian": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "GitLab": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Glean": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Instacart": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Lattice": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Samsara": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "ServiceTrade": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Tribe AI": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Upstart": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "Vanta": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
-  },
-  "Johnson & Johnson": {
-   "ok": "2026-12-28T22:22:23+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
-   "why": "the site asked the search to slow down"
-  },
-  "Merck": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
-   "why": ""
-  },
-  "Elevance Health": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
-   "why": ""
-  },
-  "CVS Health / Aetna": {
-   "ok": "2026-12-28T22:22:23+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
-   "why": "the site asked the search to slow down"
-  },
-  "Biogen": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
-   "why": ""
-  },
-  "McKesson": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-29T22:16:21+00:00",
-   "why": "the site asked the search to slow down"
   },
   "Cencora": {
-   "ok": "2026-12-28T22:22:23+00:00",
-   "tried": "2026-12-28T22:22:23+00:00",
+   "ok": "2026-12-30T10:29:12+00:00",
+   "tried": "2026-12-30T10:29:12+00:00",
    "why": ""
   },
   "The Cigna Group": {
    "ok": "2026-12-29T10:32:31+00:00",
-   "tried": "2026-12-29T10:32:31+00:00",
-   "why": ""
+   "tried": "2026-12-30T10:29:12+00:00",
+   "why": "the site asked the search to slow down"
   },
   "Humana": {
    "ok": "2026-12-29T10:32:31+00:00",
-   "tried": "2026-12-29T10:32:31+00:00",
-   "why": ""
+   "tried": "2026-12-30T10:29:12+00:00",
+   "why": "the site asked the search to slow down"
   },
   "Bristol Myers Squibb": {
    "ok": "2026-12-29T10:32:31+00:00",
@@ -328,6 +318,36 @@
   "Zillow": {
    "ok": "2026-12-28T16:32:09+00:00",
    "tried": "2026-12-29T16:30:14+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "Johnson & Johnson": {
+   "ok": "2026-12-28T22:22:23+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "Merck": {
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
+   "why": ""
+  },
+  "Elevance Health": {
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
+   "why": ""
+  },
+  "CVS Health / Aetna": {
+   "ok": "2026-12-28T22:22:23+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "Biogen": {
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
+   "why": ""
+  },
+  "McKesson": {
+   "ok": "2026-12-27T22:15:23+00:00",
+   "tried": "2026-12-29T22:16:21+00:00",
    "why": "the site asked the search to slow down"
   }
  },
@@ -477,27 +497,6 @@
    "match": true,
    "found": "2026-12-23T16:43:29+00:00"
   },
-  "progressiveleasing|seniorproductmanageragenticcommerce": {
-   "title": "Senior Product Manager- Agentic Commerce",
-   "company": "Progressive Leasing",
-   "place": "Remote: United States",
-   "posted": "2026-12-22",
-   "link": "https://himalayas.app/companies/progressive-leasing/jobs/senior-product-manager-agentic-commerce-5091877084?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
   "mirantis|seniorproductmanageraiinfrastructuremanagement": {
    "title": "Senior Product Manager - AI Infrastructure Management",
    "company": "Mirantis",
@@ -538,53 +537,6 @@
    "only": [],
    "listed": [],
    "match": true,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "arcadia|srproductmanager": {
-   "title": "Sr. Product Manager",
-   "company": "Arcadia",
-   "place": "Remote: United States",
-   "posted": "2026-12-22",
-   "link": "https://himalayas.app/companies/arcadia/jobs/sr-product-manager?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "technology",
-   "pay_low": 130000,
-   "pay_high": 185000,
-   "notes": [
-    "Ad asks for a coding or engineering background",
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "nava|seniorprincipalproductmanager": {
-   "title": "Senior/ Principal Product Manager",
-   "company": "Nava",
-   "place": "Remote: United States",
-   "posted": "2026-12-22",
-   "link": "https://himalayas.app/companies/nava/jobs/senior-principal-product-manager?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "other",
-   "pay_low": 121500,
-   "pay_high": 173000,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
    "found": "2026-12-23T16:43:29+00:00"
   },
   "eftsure|srproductmanagerdatapartnerships": {
@@ -629,77 +581,6 @@
    "match": false,
    "found": "2026-12-23T16:43:29+00:00"
   },
-  "mirantis|technicalproductmanagerkubernetesservicesremoteintheus": {
-   "title": "Technical Product Manager, Kubernetes Services \u2013 remote in the US",
-   "company": "Mirantis",
-   "place": "Remote: United States",
-   "posted": "2026-12-22",
-   "link": "https://himalayas.app/companies/mirantis/jobs/technical-product-manager-kubernetes-services-remote-in-the-us?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "technology",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "deloroconsulting|businesstransformationchangemanagementlead": {
-   "title": "Business Transformation Change Management Lead",
-   "company": "Del Oro Consulting",
-   "place": "Remote: United States",
-   "posted": "2026-12-22",
-   "link": "https://himalayas.app/companies/del-oro-consulting/jobs/business-transformation-change-management-lead?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": false,
-   "sector": "other",
-   "pay_low": 156000,
-   "pay_high": 166400,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "BA Leader",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
-  "cardinal|managerproductmanagementkinaxiscoe|20192845": {
-   "title": "Manager \u2013 Product Management \u2013 Kinaxis CoE",
-   "company": "Cardinal Health",
-   "place": "US-Nationwide-FIELD",
-   "posted": "2026-12-22",
-   "link": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/US-Nationwide-FIELD/Manager---Product-Management---Kinaxis-CoE_20192845",
-   "source": "Cardinal Health",
-   "via": "Company careers site",
-   "fortune": true,
-   "sector": "healthcare",
-   "req": "20192845",
-   "closes": "2027-01-10",
-   "ad": "8286f56de9",
-   "wide": true,
-   "pay_low": 106700,
-   "pay_high": 167640,
-   "notes": [
-    "Pay range starts below $165,000",
-    "Ad mentions 20% or more travel"
-   ],
-   "resume": "HCR (healthcare payer)",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-23T16:43:29+00:00"
-  },
   "energyhub|directorproductmanagement": {
    "title": "Director, Product Management",
    "company": "EnergyHub",
@@ -719,29 +600,6 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-23T18:42:23+00:00"
-  },
-  "legence|corporateaitransformationlead": {
-   "title": "Corporate AI Transformation Lead",
-   "company": "Legence",
-   "place": "Remote: United States",
-   "posted": "2026-12-22",
-   "link": "https://himalayas.app/companies/legence/jobs/corporate-ai-transformation-lead?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "technology",
-   "pay_low": 145000,
-   "pay_high": 180000,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "AI Digital PM",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
    "found": "2026-12-23T18:42:23+00:00"
   },
   "averydennison|directormanufacturingdigitaltransformation": {
@@ -789,32 +647,6 @@
    "only": [],
    "listed": [],
    "match": false,
-   "found": "2026-12-23T22:21:56+00:00"
-  },
-  "veeva|technicalproductmanageraipromomatscommercialcontent|82faab57-2750-4c8a-be39-50bc58a6b51b": {
-   "title": "Technical Product Manager (AI) - PromoMats - Commercial Content",
-   "company": "Veeva",
-   "place": "Massachusetts - Boston",
-   "posted": "2026-12-22",
-   "link": "https://jobs.lever.co/veeva/82faab57-2750-4c8a-be39-50bc58a6b51b",
-   "source": "Veeva",
-   "via": "Company careers site",
-   "fortune": false,
-   "sector": "pharma",
-   "req": "82faab57-2750-4c8a-be39-50bc58a6b51b",
-   "wide": true,
-   "pay_low": 75000,
-   "pay_high": 165000,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "PHLS (pharma)",
-   "out": [],
-   "only": [],
-   "listed": [
-    "MA"
-   ],
-   "match": true,
    "found": "2026-12-23T22:21:56+00:00"
   },
   "payabli|principalproductmanagerpayin": {
@@ -1688,29 +1520,6 @@
    "match": false,
    "found": "2026-12-29T16:30:14+00:00"
   },
-  "sunnybenefits|directorproductmanagementdataai": {
-   "title": "Director, Product Management, Data & AI",
-   "company": "Sunny Benefits Inc.",
-   "place": "Remote: United States",
-   "posted": "2026-12-29",
-   "link": "https://himalayas.app/companies/sunny-benefits-inc/jobs/director-product-management-data-ai?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "wide": true,
-   "sector": "healthcare",
-   "pay_low": 150000,
-   "pay_high": 200000,
-   "notes": [
-    "Pay range starts below $165,000"
-   ],
-   "resume": "HCR (healthcare payer)",
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-29T16:30:14+00:00"
-  },
   "madisonreedhaircolorbar|directoraiproduct": {
    "title": "Director, AI Product",
    "company": "Madison Reed Hair Color Bar",
@@ -1775,6 +1584,164 @@
    "listed": [],
    "match": false,
    "found": "2026-12-29T22:16:21+00:00"
+  },
+  "cresta|forwarddeployedproductmanageraiagent": {
+   "title": "Forward Deployed Product Manager, AI Agent",
+   "company": "Cresta",
+   "place": "Remote: United States",
+   "posted": "2026-12-29",
+   "link": "https://himalayas.app/companies/cresta/jobs/forward-deployed-product-manager-ai-agent?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": 170000,
+   "pay_high": 280000,
+   "notes": [],
+   "resume": "Forward Deployed PM / Client Partner",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-30T10:29:12+00:00"
+  },
+  "ledgebrook|reinsuranceproductmanager": {
+   "title": "Reinsurance Product Manager",
+   "company": "Ledgebrook",
+   "place": "Remote: Canada, United States",
+   "posted": "2026-12-30",
+   "link": "https://himalayas.app/companies/ledgebrook/jobs/reinsurance-product-manager?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": true,
+   "sector": "technology",
+   "pay_low": 150000,
+   "pay_high": 200000,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-30T10:29:12+00:00"
+  },
+  "reign|principalproductmanageragenticactions": {
+   "title": "Principal Product Manager, Agentic Actions",
+   "company": "Reign",
+   "place": "Remote: United States",
+   "posted": "2026-12-30",
+   "link": "https://himalayas.app/companies/reign/jobs/principal-product-manager-agentic-actions?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-30T10:29:12+00:00"
+  },
+  "aledade|technicalproductmanagerpatientoutreach": {
+   "title": "Technical Product Manager, Patient Outreach",
+   "company": "Aledade",
+   "place": "Remote: United States",
+   "posted": "2026-12-30",
+   "link": "https://himalayas.app/companies/aledade/jobs/technical-product-manager-patient-outreach?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": true,
+   "sector": "healthcare",
+   "pay_low": 139000,
+   "pay_high": 180000,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "HCR (healthcare payer)",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-30T10:29:12+00:00"
+  },
+  "zscaler|staffproductmanager": {
+   "title": "Staff Product Manager",
+   "company": "Zscaler",
+   "place": "Remote: United States",
+   "posted": "2026-12-29",
+   "link": "https://himalayas.app/companies/zscaler/jobs/staff-product-manager?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": true,
+   "sector": "technology",
+   "pay_low": 143500,
+   "pay_high": 205000,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-30T10:29:12+00:00"
+  },
+  "cardinal|managerproductmanagementkinaxiscoe": {
+   "title": "Manager \u2013 Product Management \u2013 Kinaxis CoE",
+   "company": "Cardinal Health",
+   "place": "Remote: United States",
+   "posted": "2026-12-25",
+   "link": "https://himalayas.app/companies/cardinal-health/jobs/manager-product-management-kinaxis-coe?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": true,
+   "wide": true,
+   "sector": "healthcare",
+   "pay_low": 106700,
+   "pay_high": 167640,
+   "notes": [
+    "Pay range starts below $165,000",
+    "Ad mentions 20% or more travel"
+   ],
+   "resume": "HCR (healthcare payer)",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-30T10:29:12+00:00"
+  },
+  "armada|directorproductmanagementaifactory": {
+   "title": "Director, Product Management, AI Factory",
+   "company": "Armada",
+   "place": "Remote: United States",
+   "posted": "2026-12-30",
+   "link": "https://himalayas.app/companies/armada/jobs/director-product-management-ai-factory?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": 164000,
+   "pay_high": 205000,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-30T10:29:12+00:00"
   }
  }
 }
