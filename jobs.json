@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-31T10:32:58+00:00",
+ "searched": "2026-12-31T16:29:54+00:00",
  "began": "2026-12-23T16:43:29+00:00",
  "days": 7,
  "problems": [
@@ -19,189 +19,219 @@
  "extra": [],
  "sources": {
   "Himalayas": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Molina Healthcare": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "AcuityMD": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Ambience Healthcare": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Ascertain": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Care Access": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "CertifyOS": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Clarium": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Collective Health": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Doctronic": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Flatiron Health": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Fullscript": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Included Health": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Iterative Health": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Komodo Health": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Maven Clinic": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Natera": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "NeueHealth": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Omada Health": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Oscar Health": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Parachute Health": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Veeva": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Zocdoc": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Airbnb": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Assured": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Cresta": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Experian": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "GitLab": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Glean": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Instacart": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Lattice": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Samsara": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "ServiceTrade": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Tribe AI": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Upstart": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
   "Vanta": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
   },
-  "Cencora": {
-   "ok": "2026-12-31T10:32:58+00:00",
-   "tried": "2026-12-31T10:32:58+00:00",
+  "Capital One": {
+   "ok": "2026-12-31T16:29:54+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
    "why": ""
+  },
+  "Zillow": {
+   "ok": "2026-12-30T16:28:37+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "CVS Health / Aetna": {
+   "ok": "2026-12-30T22:23:10+00:00",
+   "tried": "2026-12-31T16:29:54+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "The Cigna Group": {
+   "ok": "2026-12-30T22:23:10+00:00",
+   "tried": "2026-12-30T22:23:10+00:00",
+   "why": ""
+  },
+  "Humana": {
+   "ok": "2026-12-29T10:32:31+00:00",
+   "tried": "2026-12-30T22:23:10+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "Biogen": {
+   "ok": "2026-12-29T22:16:21+00:00",
+   "tried": "2026-12-30T22:23:10+00:00",
+   "why": "the site asked the search to slow down"
+  },
+  "McKesson": {
+   "ok": "2026-12-27T22:15:23+00:00",
+   "tried": "2026-12-30T22:23:10+00:00",
+   "why": "the site asked the search to slow down"
   },
   "Pfizer": {
    "ok": "2026-12-31T10:32:58+00:00",
@@ -249,6 +279,11 @@
    "ok": "2026-12-31T10:32:58+00:00"
   },
   "Regeneron": {
+   "ok": "2026-12-31T10:32:58+00:00",
+   "tried": "2026-12-31T10:32:58+00:00",
+   "why": ""
+  },
+  "Cencora": {
    "ok": "2026-12-31T10:32:58+00:00",
    "tried": "2026-12-31T10:32:58+00:00",
    "why": ""
@@ -302,41 +337,6 @@
    "ok": "2026-12-31T10:32:58+00:00",
    "tried": "2026-12-31T10:32:58+00:00",
    "why": ""
-  },
-  "Capital One": {
-   "ok": "2026-12-30T16:28:37+00:00",
-   "tried": "2026-12-30T16:28:37+00:00",
-   "why": ""
-  },
-  "Zillow": {
-   "ok": "2026-12-30T16:28:37+00:00",
-   "tried": "2026-12-30T16:28:37+00:00",
-   "why": ""
-  },
-  "CVS Health / Aetna": {
-   "ok": "2026-12-30T22:23:10+00:00",
-   "tried": "2026-12-30T22:23:10+00:00",
-   "why": ""
-  },
-  "The Cigna Group": {
-   "ok": "2026-12-30T22:23:10+00:00",
-   "tried": "2026-12-30T22:23:10+00:00",
-   "why": ""
-  },
-  "Humana": {
-   "ok": "2026-12-29T10:32:31+00:00",
-   "tried": "2026-12-30T22:23:10+00:00",
-   "why": "the site asked the search to slow down"
-  },
-  "Biogen": {
-   "ok": "2026-12-29T22:16:21+00:00",
-   "tried": "2026-12-30T22:23:10+00:00",
-   "why": "the site asked the search to slow down"
-  },
-  "McKesson": {
-   "ok": "2026-12-27T22:15:23+00:00",
-   "tried": "2026-12-30T22:23:10+00:00",
-   "why": "the site asked the search to slow down"
   }
  },
  "rules": "dbc3992d20",
@@ -1731,6 +1731,303 @@
    ],
    "match": false,
    "found": "2026-12-31T10:32:58+00:00"
+  },
+  "corpay|seniorproductmanager": {
+   "title": "Senior Product Manager",
+   "company": "Corpay",
+   "place": "Remote: United States",
+   "posted": "2026-12-31",
+   "link": "https://himalayas.app/companies/corpay/jobs/senior-product-manager?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-31T16:29:54+00:00"
+  },
+  "clio|staffproductmanagerfirmadminandpermissions": {
+   "title": "Staff Product Manager, Firm Admin and Permissions",
+   "company": "Clio",
+   "place": "Remote: Canada, United States",
+   "posted": "2026-12-31",
+   "link": "https://himalayas.app/companies/clio/jobs/staff-product-manager-firm-admin-and-permissions?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "wide": false,
+   "sector": "technology",
+   "pay_low": 159200,
+   "pay_high": 238800,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-31T16:29:54+00:00"
+  },
+  "zillow|seoproductmanager|P751410": {
+   "title": "SEO Product Manager",
+   "company": "Zillow",
+   "place": "Remote-USA",
+   "posted": "2026-12-31",
+   "link": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/SEO-Product-Manager_P751410-1",
+   "source": "Zillow",
+   "via": "Company careers site",
+   "fortune": false,
+   "sector": "technology",
+   "req": "P751410",
+   "closes": "",
+   "ad": "26b69dfe47",
+   "wide": true,
+   "pay_low": 122200,
+   "pay_high": 205400,
+   "notes": [
+    "Ad asks for a coding or engineering background",
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-31T16:29:54+00:00"
+  },
+  "zillow|seniorproductmanager|P752361": {
+   "title": "Senior Product Manager",
+   "company": "Zillow",
+   "place": "Remote-USA",
+   "posted": "2026-12-30",
+   "link": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Product-Manager_P752361-1",
+   "source": "Zillow",
+   "via": "Company careers site",
+   "fortune": false,
+   "sector": "technology",
+   "req": "P752361",
+   "closes": "",
+   "ad": "da1ac1a795",
+   "wide": true,
+   "pay_low": 144100,
+   "pay_high": 242300,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-31T16:29:54+00:00"
+  },
+  "zillow|seniorproductmanagerseller|P751573": {
+   "title": "Senior Product Manager, Seller",
+   "company": "Zillow",
+   "place": "Remote-USA",
+   "posted": "2026-12-30",
+   "link": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Product-Manager--Seller_P751573-1",
+   "source": "Zillow",
+   "via": "Company careers site",
+   "fortune": false,
+   "sector": "technology",
+   "req": "P751573",
+   "closes": "",
+   "ad": "5bda3f6e96",
+   "wide": true,
+   "pay_low": 144100,
+   "pay_high": 242300,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-31T16:29:54+00:00"
+  },
+  "zillow|seniorproductmanageragentperformance|P750062": {
+   "title": "Senior Product Manager, Agent Performance",
+   "company": "Zillow",
+   "place": "Remote-USA",
+   "posted": "2026-12-30",
+   "link": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Product-Manager--AI-Platform---Ecosystem_P750062",
+   "source": "Zillow",
+   "via": "Company careers site",
+   "fortune": false,
+   "sector": "technology",
+   "req": "P750062",
+   "closes": "",
+   "ad": "641c48b362",
+   "wide": true,
+   "pay_low": 144100,
+   "pay_high": 242300,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-31T16:29:54+00:00"
+  },
+  "zillow|seniorseoproductmanagerstreeteasy|P751024": {
+   "title": "Senior SEO Product Manager, StreetEasy",
+   "company": "Zillow",
+   "place": "Remote-USA",
+   "posted": "2026-12-30",
+   "link": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-SEO-Product-Manager--StreetEasy_P751024-1",
+   "source": "Zillow",
+   "via": "Company careers site",
+   "fortune": false,
+   "sector": "technology",
+   "req": "P751024",
+   "closes": "",
+   "ad": "7be0f71c9a",
+   "wide": true,
+   "pay_low": 116000,
+   "pay_high": 195000,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-31T16:29:54+00:00"
+  },
+  "zillow|principalproductmanagerrentallistings|P751113": {
+   "title": "Principal Product Manager, Rental Listings",
+   "company": "Zillow",
+   "place": "Remote-USA",
+   "posted": "2026-12-30",
+   "link": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Principal-Product-Manager--Rental-Listings_P751113-1",
+   "source": "Zillow",
+   "via": "Company careers site",
+   "fortune": false,
+   "sector": "technology",
+   "req": "P751113",
+   "closes": "",
+   "ad": "17c156aa60",
+   "wide": false,
+   "pay_low": 173000,
+   "pay_high": 290900,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-31T16:29:54+00:00"
+  },
+  "zillow|principalproductmanagerdirectedworkflows|P751276": {
+   "title": "Principal Product Manager, Directed Workflows",
+   "company": "Zillow",
+   "place": "Remote-USA",
+   "posted": "2026-12-30",
+   "link": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Principal-Product-Manager--Directed-Workflows_P751276-1",
+   "source": "Zillow",
+   "via": "Company careers site",
+   "fortune": false,
+   "sector": "technology",
+   "req": "P751276",
+   "closes": "",
+   "ad": "9d55fd4093",
+   "wide": false,
+   "pay_low": 173000,
+   "pay_high": 290900,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-31T16:29:54+00:00"
+  },
+  "zillow|seniorproductmanagerrichmedia|P751273": {
+   "title": "Senior Product Manager, Rich Media",
+   "company": "Zillow",
+   "place": "Remote-USA",
+   "posted": "2026-12-30",
+   "link": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Product-Manager--Rich-Media_P751273-1",
+   "source": "Zillow",
+   "via": "Company careers site",
+   "fortune": false,
+   "sector": "technology",
+   "req": "P751273",
+   "closes": "",
+   "ad": "66f0acbafa",
+   "wide": true,
+   "pay_low": 144100,
+   "pay_high": 242300,
+   "notes": [
+    "Pay range starts below $165,000"
+   ],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-31T16:29:54+00:00"
+  },
+  "zillow|principalproductmanagergenaimediaexperiences|P751651": {
+   "title": "Principal Product Manager, GenAI Media Experiences",
+   "company": "Zillow",
+   "place": "Remote-USA",
+   "posted": "2026-12-30",
+   "link": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Principal-Product-Manager--GenAI-Media-Experiences_P751651",
+   "source": "Zillow",
+   "via": "Company careers site",
+   "fortune": false,
+   "sector": "technology",
+   "req": "P751651",
+   "closes": "",
+   "ad": "394de44d52",
+   "wide": false,
+   "pay_low": 185800,
+   "pay_high": 312400,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-31T16:29:54+00:00"
+  },
+  "zillow|principalproductmanagerquotetocash|P751935": {
+   "title": "Principal Product Manager, Quote-to-Cash",
+   "company": "Zillow",
+   "place": "Remote-USA",
+   "posted": "2026-12-31",
+   "link": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Principal-Product-Manager--Quote-to-Cash_P751935",
+   "source": "Zillow",
+   "via": "Company careers site",
+   "fortune": false,
+   "sector": "technology",
+   "req": "P751935",
+   "closes": "",
+   "ad": "09757e6d98",
+   "wide": false,
+   "pay_low": 173000,
+   "pay_high": 290900,
+   "notes": [],
+   "resume": "AI Digital PM",
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-31T16:29:54+00:00"
   }
  }
 }
